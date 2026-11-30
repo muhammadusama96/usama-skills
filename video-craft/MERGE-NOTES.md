@@ -80,3 +80,38 @@ under their original names.
   back from the public repo until Beyond Tahir gives written permission, per
   the standing flag. It is NOT in this tree and NOT in the weekly diff map;
   the hold is recorded here so a future run does not sync it by accident.
+
+## Weekly sync — 2026-11-30
+
+- **sumi synced:** low-memory Chatterbox fallback (2026-11-24, proven on
+  Letters Part 16 + Green Valley Part 7) added to `SKILL.md` §Voice —
+  split-phase route (`lowmem_load.py`, one submodule per process) when free
+  RAM stays below ~2.5 GB. No secrets in the addition (local paths only).
+  Router Track 1 updated.
+- **herk-edit-kit synced:** FilmCraft-from-scratch section (standing, the
+  user 2026-11-14) added to `SKILL.md` — the scheduled Anime Valley videos
+  build through FilmCraft Part 7, not this kit's HyperFrames compositions;
+  the house style still applies as editing judgement. Placed after "The loop
+  that makes it work", as in the live file; the sumi link adapted to the
+  merged tree (`../sumi/SKILL.md`). Router Track 2 updated.
+- **Held back, not published: `anthropic-craft` + the sumi "Anthropic craft"
+  section.** New live skill (created 2026-11-25, 8 files: learnings from
+  Anthropic's GitHub repos, adapted in our own words). Its own `SKILL.md`
+  says nothing from it goes into the public repo without a separate license
+  confirmation per item — so the skill itself is NOT in this tree, and the
+  "Anthropic craft — prompting and gate loops" section the live sumi
+  `SKILL.md` added 2026-11-25 (which points at the `anthropic-craft`
+  references) is NOT synced either; syncing it would leave dangling links to
+  files that are not in the repo. Both are recorded here so a future run
+  picks them up once the license confirmation lands. Candidates once
+  confirmed (per the skill itself): the prompt-template structure, the
+  hook-rules checklist, the skill-structure rules (Apache 2.0, keep the
+  notice). Never copy `doc-coauthoring` or prompt-tutorial text.
+- **Held back, still: `beyond-gtaclips`.** No change — still awaiting Beyond
+  Tahir's written permission. NOT in this tree, NOT in the weekly diff map.
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
+  219 MB, generated media), `__pycache__/`, `.write-lock`. The Kaggle
+  account name + notebook URL the live sumi `SKILL.md` carries stay
+  re-scrubbed. No other live changes existed: every other diff is a
+  merge-time edit (2026-11-14) or a 2026-11-16 sync adaptation — left
+  untouched.

@@ -110,6 +110,11 @@ story, direction, artwork, animation, narration, local sound and review.
   friend a story, never loud or performative. **Chatterbox runs must be
   STAGGERED, never parallel:** each generation holds ~3 GB RAM and parallel
   runs OOM-kill each other on this 6 GB VM — one voice generation at a time.
+  **Low-memory fallback (2026-11-24, proven on Letters Part 16 + Green Valley
+  Part 7):** when free RAM stays below ~2.5 GB, do NOT wait for a free window
+  and do NOT ask the user to record — use the split-phase route
+  (`lowmem_load.py`, one submodule per process: conditionals → T3 tokens →
+  S3Gen wav, each phase ~1.2–2.1 GB).
 - **Joining:** join clips with the concat filter and re-encode, never `-c copy`;
   measure the voice level in every segment.
 - **Narration routing:** ElevenLabs, Voicebox, the user's own recording, or none
@@ -134,6 +139,12 @@ reusable motion graphics, local HyperFrames rendering.
   source B-roll, one visual per noun phrase → build → mix → render draft →
   check → final. Check before delivery: re-transcribe the final render and
   compare words at every cut; frame strips across every cut.
+- **FilmCraft route for scheduled Anime Valley videos (standing, 2026-11-14):**
+  the assembly route for the month schedule, Letters daily series, Buster & Pip
+  serial and Green Valley is the FilmCraft-from-scratch Part 7 process (Track 1),
+  NOT this kit's HyperFrames compositions. The house style above still applies
+  as editing judgement. This kit stays the route for recorded / talking-head
+  reels and motion-graphics work outside the scheduled anime films.
 - **Every correction becomes a permanent skill rule.** "Fix it, then add this to
   the skill so it never happens again." Never give the same note twice.
 - **Note:** the kit's `SKILL.md` says its 15 sub-skills are symlinked; in this
