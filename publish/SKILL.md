@@ -1,6 +1,6 @@
 ---
 name: publish
-description: Getting finished work out — social publishing (Facebook / Instagram Graph API and browser routes), the Viral Daily runbook for @viraldaily.official, book publishing with KDP, story writing, and free virality prediction. Use when publishing, scheduling or posting finished work, scoring a video idea or hook before posting, or when writing the story itself.
+description: Getting finished work out — social publishing (Facebook / Instagram Graph API and browser routes), the Viral Daily runbook for @viraldaily.official, book publishing with KDP, story writing, free virality prediction, and retrying a scheduled upload stopped by verification. Use when publishing, scheduling or posting finished work, scoring a video idea or hook before posting, retrying a scheduled upload, or when writing the story itself.
 ---
 
 # publish
@@ -8,7 +8,8 @@ description: Getting finished work out — social publishing (Facebook / Instagr
 Merged 2026-11-14 from five originals: `facebook-instagram`,
 `social_publishing_instagram_cover`, `viral-daily`, `beyond-words`, `oh-story`.
 A sixth original, `viral-prediction`, was added in the weekly sync of
-2026-11-16 as Track 6. Every original file is preserved whole under its own
+2026-11-16 as Track 6, and a seventh, `social_publishing_scheduled_browser_retry`,
+in the weekly sync of 2026-11-30 as Track 7. Every original file is preserved whole under its own
 subfolder; this file is the router and the shared rules.
 
 > **Credit — Beyond Tahir.** The book-publishing track in this skill
@@ -32,6 +33,7 @@ subfolder; this file is the router and the shared rules.
 | Publish a book (KDP) | 4 — Book publishing | `beyond-words/` |
 | Write a short story | 5 — Story writing (oh-story) | `oh-story/SKILL.md` |
 | Score a video idea or hook before posting | 6 — Virality prediction | `viral-prediction/SKILL.md` |
+| Retry a scheduled upload stopped by verification | 7 — Scheduled browser retry | `social_publishing_scheduled_browser_retry/SKILL.md` |
 
 ## Shared rules
 
@@ -91,8 +93,8 @@ first.
   replacement and verify it live, then — and only then — deal with the original.
 - **Provenance preserved verbatim** in `social_publishing_instagram_cover/skill.yaml`:
   amends skill `social_publishing`, reviewed_revision
-  `60ab6d283492083d4687a666a67fe45893659c840b7c8b31921960ba2f92e3aa`, reviewed
-  2026-11-13, review_after 2026-12-13, rationale as written in the file. The base
+  `9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb`, reviewed
+  2026-11-24, review_after 2026-12-24, rationale as written in the file. The base
   skill itself is not in this repo — this amendment stands alone here.
 
 ## Track 3 — Viral Daily runbook (@viraldaily.official)
@@ -124,9 +126,26 @@ exists).
   changed in between; free-licence stock video (Pexels, Pixabay, Mixkit, Coverr)
   also fine; generated images only where no real footage fits; never post
   someone else's whole video as-is.
-- **Reel structure (standing):** banner first, then alternate real video and
-  animated clips (real first, then animated, then real, then animated), end with
-  "Please follow, like, share and comment".
+- **Reel structure (standing, 2026-11-17):** OPEN ON REAL FOOTAGE — the first
+  visual of the reel is a real video clip of the moment, never the banner, never
+  an AI image. AI pictures go only IN BETWEEN real clips. The banner is the
+  COVER/thumbnail frame only. End with "Please follow, like, share and comment".
+- **Assembly rule (2026-11-18):** NEVER mix video filters and audio loudnorm in
+  one filter_complex — it silently drops audio packets. Encode video-only first,
+  then loudnorm the audio separately and mux with `-c copy`. Always run the audio
+  packet-gap check on the final file.
+- **Two news in one video (2026-11-18):** every regular reel gathers TWO viral
+  news — one GTA 6 story plus one other viral story — in the same video. The
+  daily roundup keeps one GTA 6 story among its 5–8 stories.
+- **Original content only (2026-11-18):** after Instagram's unoriginal-content
+  flag, every reel must be clearly transformed original content — our own edit,
+  voiceover, captions and structure, never a lightly re-cut repost. Clips of a
+  real moment: max 5 s, speed-changed, surrounded by our own material.
+- **Replying to comments (2026-11-18, STANDING):** reply to EVERY new comment
+  on @viraldaily.official (browser, full permission, verify the username first);
+  never reply to spam/scams/hate — hide those; never reply twice. Cross-reply
+  from this account on new @animevalleystories reels — one genuine short comment
+  per new brand post.
 - **Voice rule (standing, all videos):** add voice in ALL new videos — no
   music-only new videos.
 - **"What the winners taught us"** in the original is a condensation of the
@@ -219,6 +238,34 @@ before relying on any limit.
   (7-day trial, no free tier), Vizard (score never appears per clip). Do not pay
   to unlock any of these.
 
+## Track 7 — Scheduled browser verification retry
+
+Source: `social_publishing_scheduled_browser_retry/` (2 files), added in the
+weekly sync of 2026-11-30. A learned-skill amendment to `social_publishing`:
+when a scheduled browser upload stops on "Verify it is you", retry it once in
+the main in-chat browser — after checking the live post and the signed-in
+account.
+
+- **Check before you retry:** check the live channel/schedule first — retry
+  only when the post is not live and no duplicate would result. Confirm the
+  signed-in account matches the intended channel before uploading anything;
+  a mismatch → stop and report it, do not switch accounts through a
+  verification step.
+- **Never solve a verification check:** never enter a verification code, phone
+  number or password, and never clear a verification check yourself. If the
+  main browser also stops on verification, stop and report the exact step.
+- **Carry the approved version unchanged:** the exact approved file, caption,
+  title, description, tags and publication time — no change to the approved
+  version. Use the browser in the latest chat; close previous browsers for the
+  same account first. Watch the upload through to publication and read the live
+  post back before calling it done.
+- **Provenance preserved verbatim** in
+  `social_publishing_scheduled_browser_retry/skill.yaml`: amends skill
+  `social_publishing`, reviewed 2026-11-27, review_after 2026-12-27, rationale
+  as written in the file. The base skill itself is not in this repo — this
+  amendment stands alone here. The skill is a managed learned skill inside its
+  30-day measurement window (to 2026-12-27).
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
@@ -229,4 +276,5 @@ before relying on any limit.
 | beyond-words | 116 | `beyond-words/` | Track 4 — KDP book publishing |
 | oh-story | 3 | `oh-story/` | Track 5 — story writing (appendix; pre-reads absent) |
 | viral-prediction | 2 | `viral-prediction/` | Track 6 — free virality prediction (local scorer not shipped) |
-| **Total** | **127** | | |
+| social_publishing_scheduled_browser_retry | 2 | `social_publishing_scheduled_browser_retry/` | Track 7 — scheduled browser verification retry |
+| **Total** | **129** | | |

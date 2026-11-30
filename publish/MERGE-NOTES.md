@@ -64,36 +64,39 @@ preserved whole under their original names.
   sections stay pointers to video-craft — the live file's re-expanded versions
   were NOT copied back; only the genuinely new sections were added.
 
-## Weekly sync — 2026-11-22
+## Weekly sync — 2026-11-30
 
-- **viral-daily synced (live file 2026-11-18, newer than staging 2026-11-16).**
-  Five genuinely new live sections carried over, de-personalised
-  ("Usama" → "the user"), merge dedup kept:
-  - **Assembly rule (2026-11-18):** never mix video filters and audio
-    loudnorm in one filter_complex (it silently dropped ~3 s of audio
-    packets); encode video-only first, loudnorm separately, mux with
-    `-c copy`; always run the audio packet-gap check. Inserted as run
-    step 3 — this also fixes the live file's duplicate numbering (it had
-    two step 3s); REA-FIRST and later steps renumbered 4–7.
-  - **GTA focus — two news in one video (2026-11-18 evening):** every
-    regular reel gathers TWO viral news — one GTA 6, one other viral news;
-    caption covers both; roundup keeps one GTA 6 story among its 5–8.
-  - **More original content (2026-11-18 evening):** after the "Unoriginal
-    content — In review" flag — every reel clearly transformed original
-    content; others' clips max 5 s, speed-changed, surrounded by our own
-    material.
-  - **Reel structure corrected (2026-11-17):** open on a REAL video clip —
-    never the banner, never an AI image. The banner is the cover/thumbnail
-    frame only. Replaces staging's "Banner first" version (which predated
-    the correction).
-  - **Replying to comments + cross-replies (2026-11-18):** reply to EVERY
-    new comment; cross-reply from this account on new @animevalleystories
-    reels.
-- **Merge dedup kept again:** the "What the winners taught us" and
-  FilmCraft Part 7 sections stay pointers to video-craft; the Geolyth
-  pattern section keeps staging's condensed/updated wording (the live
-  file's older detailed version was NOT copied back). No other live
-  changes: the rest of the live-vs-staging diff is the Nov 14 merge
-  adaptations. Publish file count unchanged (127 original-skill files).
-- **Note:** the account itself stays paused while @viraldaily.official is
-  disabled — this sync is of the playbook only, not a resume order.
+- **New skill added: `social_publishing_scheduled_browser_retry` (2 files)
+  → Track 7.** Learned skill created live 2026-11-27 (amends
+  `social_publishing`): retry a scheduled browser upload stopped on "Verify
+  it is you" once, in the main in-chat browser, after a live-post check and
+  a signed-in account check — never solving a verification check, never
+  uploading to a wrong channel. Copied whole (`SKILL.md`, `skill.yaml`); the
+  editor lock file (`.write-lock`) is never synced. Router updated:
+  front-matter description, intro line, job table, new Track 7 section,
+  "What came from where" table (127 → 129 files). The skill is a managed
+  learned skill inside its 30-day measurement window (to 2026-12-27); its
+  `skill.yaml` keeps its internal evidence handles and run ID, as the merged
+  copy already does for `social_publishing_instagram_cover`.
+- **viral-daily synced (live additions 2026-11-17/18):** ASSEMBLY RULE (never
+  mix video filters and audio loudnorm in one filter_complex — encode
+  video-only first, then loudnorm separately; always run the audio
+  packet-gap check), GTA focus — TWO NEWS IN ONE VIDEO (every regular reel
+  gathers one GTA 6 story + one other viral story), More original content
+  (after Instagram's unoriginal-content flag — clearly transformed original
+  content only), Reel structure rewritten (OPEN ON REAL FOOTAGE — first
+  visual is a real video clip, never the banner or an AI image; banner is
+  the cover frame only), Replying to comments + CROSS-REPLIES (reply to every
+  new comment; one genuine comment per new brand reel from this account).
+  Run steps renumbered so the ASSEMBLY RULE is step 3 and REA-FIRST is step
+  4 (the live file numbers both "3."). Router Track 3 updated.
+- **`social_publishing_instagram_cover` synced:** `skill.yaml` review
+  metadata renewed 2026-11-24 (reviewed_revision, evidence handles,
+  rationale, review_after 2026-12-24, run ID). Copied whole. Router Track 2
+  provenance snapshot updated to the new values.
+- **Merge dedup kept:** the "What the winners taught us" and FilmCraft Part 7
+  sections stay pointers to video-craft, and the Geolyth pattern stays the
+  condensed merged version — the live file's re-expanded versions were NOT
+  copied back; only the genuinely new sections were added. The Facebook Page
+  ID in `facebook-instagram/SCOPE-NOTE.md` stays scrubbed
+  (`00000000000000000` in the merged copy).
