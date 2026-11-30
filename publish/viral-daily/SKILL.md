@@ -38,13 +38,13 @@ The run steps (account-specific — kept here in full):
 
 1. Read the posted log at `~/workspace/second-instagram/POSTED.md`. Never repeat a topic already posted.
 2. Check what is going VIRAL right now, worldwide: X/Twitter, TikTok, Instagram, YouTube, Google Trends / news. Pick the strongest — spiking fast, lots of engagement, worldwide appeal, still fresh. Verify it is real and current before making anything.
-3. **ASSEMBLY RULE (the user, 2026-11-18, from the GTA 6 contract reel): NEVER mix video filters and audio loudnorm in one filter_complex** — the first assembly silently dropped ~3 s of audio packets (voice lines missing) and it reproduced on re-runs. Always encode video-only first, then loudnorm the audio separately and mux with `-c copy`. Always run the **audio packet-gap check** on the final file — volumedetect means alone do not catch a dropped-packet hole.
+3. **ASSEMBLY RULE (2026-11-18, from the GTA 6 contract reel): NEVER mix video filters and audio loudnorm in one filter_complex** — the first assembly silently dropped ~3 s of audio packets (voice lines missing) and it reproduced on re-runs. Always encode video-only first, then loudnorm the audio separately and mux with `-c copy`. Always run the **audio packet-gap check** on the final file — volumedetect means alone do not catch a dropped-packet hole.
 4. **REA-FIRST RULE:** before making any reel, find the TOP VIRAL REEL on that same trend, get its video file, and break it down with rea-video (`~/.local/bin/rea-video decompose <file> -o ~/workspace/second-instagram/rea-video-out/<topic> --lang en`, after reading `../../video-craft/rea-video/SKILL.md` in this repo). Learn its format: shot count, shot lengths, caption style, music and SFX, pacing, how the hook works. Then build OUR reel in that SAME format with our own images, words and edit — same style and structure, never their footage or audio as-is. If no competitor reel can be fetched, build in the quality-bar format below and note that no rea breakdown was available.
 5. If a NEW strong viral topic appeared since the last check, make an original vertical reel (9:16, max ~30 s) and post it straight away. Several new strong trends → a reel for each. No daily maximum.
 6. Nothing new → post NOTHING. Do not re-cover an old topic, do not force a reel.
 7. **DAILY MINIMUM:** at least ONE reel per day. If the log shows zero posted today, this run MUST post one — the strongest topic of the day, even if not brand-new.
 
-## GTA focus — TWO NEWS IN ONE VIDEO (the user, 2026-11-18 evening, voice notes ~19:24 + ~19:35, Whisper-verified — CORRECTS both the 07:59 "GTA 6 in every video" rule and the alternation reading of it)
+## GTA focus — TWO NEWS IN ONE VIDEO (the user, 2026-11-18 evening, voice notes ~19:24 + ~19:35, Whisper-verified — CORRECTS both the 07:59 "GTA 6 in every video" rule and my alternation reading of it)
 
 Focus on whichever GTA is the newest version — right now that is GTA 6 (GTA VI, launching 2026-11-19). If a newer GTA version comes out later, switch to that one.
 
@@ -98,10 +98,10 @@ Real footage first — not just pictures. People engage more with real moments.
 - Generated images only for shots where no real footage exists.
 - NEVER post someone else's whole video or reel as-is — always re-edit short clips into our own reel, never a full repost.
 
-## Reel structure — real video first, AI pictures in between, end CTA (the user, 2026-11-17, CORRECTED — open on real video)
+## Reel structure — real video first, AI pictures in between, end CTA (the user, 2026-11-17)
 
 Every regular Viral Daily reel follows this order:
-- **OPEN ON REAL FOOTAGE (the user, 2026-11-17, STANDING — asked before and it was missed): the first visual of the reel is a REAL video clip of the moment — never the banner, never an AI image.** Start the video with a real video.
+- **OPEN ON REAL FOOTAGE (the user, 2026-11-17, STANDING — he asked before and it was missed): the first visual of the reel is a REAL video clip of the moment — never the banner, never an AI image.** Start the video with a real video.
 - **AI pictures go only IN BETWEEN real clips** — alternate real video, AI picture, real video, AI picture; never two of the same kind in a row.
 - The banner (topic/title + Viral Daily identity) is the COVER/thumbnail frame only — it does not open the video.
 - **End card last: "Please follow, like, share and comment"** — the final frame of every reel.
@@ -131,7 +131,7 @@ Instagram auto-applies an "AI content" label to this account's reels — confirm
 
 ## Replying to comments (the user, 2026-11-18, STANDING)
 
-Reply to EVERY new comment on this account, whether the commenter is the user's own account or someone else's. FULL browser permission — never ask for permission to reply; just do it in the browser (the connector does not list this account). Verify username viraldaily.official before replying; any other account → stop. Style: short and friendly; for one-word CTA comments deliver the promised answer/detail; for GTA 6 comments keep GTA 6 in the reply. Never reply to spam/scams/hate — hide those instead. Never reply twice to the same comment — the recurring check keeps a replied log at `~/workspace/instagram-comments/replied-comments.md`.
+Reply to EVERY new comment on this account, whether the commenter is the user's own account or someone else's. FULL browser permission — never ask him for permission to reply; just do it in the browser (the connector does not list this account). Verify username viraldaily.official before replying; any other account → stop. Style: short and friendly; for one-word CTA comments deliver the promised answer/detail; for GTA 6 comments keep GTA 6 in the reply. Never reply to spam/scams/hate — hide those instead. Never reply twice to the same comment — the recurring check keeps a replied log at `~/workspace/instagram-comments/replied-comments.md`.
 
 **CROSS-REPLIES (the user, 2026-11-18, STANDING):** also comment from this account on new @animevalleystories reels (browser) — one genuine short comment per new brand post, in Viral Daily's friendly voice, never the same text twice in a row. And reply to comments the brand or personal accounts leave here.
 
