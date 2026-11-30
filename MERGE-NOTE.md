@@ -159,3 +159,54 @@ to GitHub.
   change — those were left untouched.
 - **Stale `SYNC-NOTE.md`:** removed from the live GitHub repo in this run
   (it described the old 19-skill sync; this note replaces it).
+
+## Weekly sync — 2026-11-30 (fourth run under the merged layout)
+
+- **New skill added: `social_publishing_scheduled_browser_retry` (2 files)
+  → `publish/` (Track 7).** Learned skill created live 2026-11-27 (amends
+  `social_publishing`): retry a scheduled browser upload stopped on "Verify
+  it is you" once, in the main in-chat browser, after a live-post check and
+  a signed-in account check — never solving a verification check, never
+  uploading to a wrong channel. Copied whole (`SKILL.md`, `skill.yaml`);
+  `.write-lock` never synced. Router (`publish/SKILL.md`),
+  `publish/MERGE-NOTES.md` and root README mapping updated: 21 → 22
+  originals, 729 → 731 files. The skill is a managed learned skill inside
+  its 30-day measurement window (to 2026-12-27); its `skill.yaml` keeps its
+  internal evidence handles and run ID, as the merged copy already does for
+  `social_publishing_instagram_cover`.
+- **Synced (live changes since 2026-11-23):**
+  `video-craft/sumi/SKILL.md` (low-memory Chatterbox fallback, 2026-11-24 —
+  split-phase route when free RAM stays below ~2.5 GB, proven on Letters
+  Part 16 + Green Valley Part 7), `video-craft/herk-edit-kit/SKILL.md`
+  (FilmCraft-from-scratch section — the scheduled Anime Valley videos build
+  through FilmCraft Part 7, not HyperFrames; sumi link adapted to the merged
+  tree), `publish/viral-daily/SKILL.md` (ASSEMBLY RULE 2026-11-18 — never mix
+  video filters and audio loudnorm in one filter_complex; GTA focus — TWO
+  NEWS IN ONE VIDEO; More original content after the unoriginal-content
+  flag; Reel structure rewritten — OPEN ON REAL FOOTAGE, banner is the cover
+  frame only; Replying to comments + CROSS-REPLIES),
+  `publish/social_publishing_instagram_cover/skill.yaml` (review metadata
+  renewed 2026-11-24: reviewed_revision, evidence handles, rationale,
+  review_after 2026-12-24, run ID). Re-scrubbed on copy: no passwords, keys,
+  tokens, emails, phone numbers or private account IDs in any synced file.
+  Routers updated: video-craft Tracks 1–2, publish Tracks 2–3 and 7.
+- **Held back, not published: `anthropic-craft` + the sumi "Anthropic craft"
+  section.** New live skill (created 2026-11-25, 8 files: learnings from
+  Anthropic's GitHub repos, adapted in our own words). Its own `SKILL.md`
+  says nothing from it goes into the public repo without a separate license
+  confirmation per item — so the skill itself is NOT in this tree, and the
+  "Anthropic craft — prompting and gate loops" section the live sumi
+  `SKILL.md` added 2026-11-25 (which points at the `anthropic-craft`
+  references) is NOT synced either; syncing it would leave dangling links to
+  files that are not in the repo. Recorded in `video-craft/MERGE-NOTES.md`
+  so a future run picks them up once the license confirmation lands.
+- **Held back, still: `beyond-gtaclips`.** Third-party Beyond Tahir skill —
+  still awaiting his written permission. NOT in the merged tree, NOT in the
+  weekly diff map.
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
+  219 MB, generated media), `__pycache__/`, `.write-lock`. The Kaggle
+  account name + notebook URL in the live sumi `SKILL.md` and the Facebook
+  Page ID in the live `facebook-instagram/SCOPE-NOTE.md` stay re-scrubbed.
+  No other live changes existed: every other diff between the live skills
+  and this tree is a merge-time edit (2026-11-14) or a 2026-11-16 sync
+  adaptation — left untouched.
