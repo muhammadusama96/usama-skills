@@ -39,6 +39,10 @@ Before a creative session read `MOTION_PHILOSOPHY.md` and the project's DESIGN.m
 
 Every note on a draft becomes a permanent rule in a skill: fix the edit AND write the fix into the skill as a rule, a check, or a script change. Ask for that explicitly ("Fix it, then add this to the skill so it never happens again"). The next edit starts from the improved skill. This is the same as this workspace's auto-skill rule.
 
+## FilmCraft-from-scratch — the build route for Anime Valley scheduled videos (standing, the user 2026-11-14)
+
+For the user's scheduled Anime Valley videos (month schedule, Letters daily series, Buster & Pip serial, Green Valley), the assembly route is the FilmCraft-from-scratch process, NOT this kit's HyperFrames compositions. This kit's house style (fast cuts, every shot must move, word-by-word captions, −14 LUFS) still applies as editing judgement, but the build itself goes through FilmCraft v0.20.1 at `~/workspace/filmcraft/` (`filmcraft-cli` headless): poster 0–3 s + story clips + subscribe banner last, captions burned (`burnCaptions: true`), voice + music mixed, loudness to −14 LUFS; bitrateMode `crf` + crf 23 (crf alone is ignored). Divide the build among parallel agents (script, voice, poster/banner, clips, captions, metadata); build at least one day before upload day; upload browser-first. Do NOT use Kaggle and do NOT retry the blocked built-in video generator (lasting 403). Full process: `../sumi/SKILL.md`, "FilmCraft-from-scratch build process". This kit stays the route for editing recorded / talking-head reels and motion-graphics work outside the scheduled anime films.
+
 ## House reel style — the numbers (measured on Nate's 27 top reels)
 
 - Speech starts within 0.1 s. No intro/outro card. File ends right after the last word.
