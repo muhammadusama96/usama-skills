@@ -100,3 +100,24 @@ preserved whole under their original names.
   copied back; only the genuinely new sections were added. The Facebook Page
   ID in `facebook-instagram/SCOPE-NOTE.md` stays scrubbed
   (`00000000000000000` in the merged copy).
+
+## Weekly sync — 2026-12-07
+
+- **`social_publishing_scheduled_browser_retry` synced:** TikTok slider
+  CAPTCHA rule added to `SKILL.md` (the only verification exception —
+  look at the picture first, one slow smooth continuous drag, watch the
+  piece not the track, max 3 attempts on the same upload, then stop and
+  tell the user; any other verification stop → stop, tell the user first,
+  hand the browser over, resume the same upload after the user solves it
+  without a duplicate) plus the TikTok Studio link. `skill.yaml` review
+  metadata renewed 2026-12-03 (reviewed_revision, review_after
+  2027-01-02, run ID). No secrets in either file. Router Track 7 updated:
+  intro, verification bullet, new slider bullet, provenance snapshot.
+- **`social_publishing_instagram_cover` synced:** `skill.yaml` review
+  metadata renewed 2026-12-03 (reviewed_revision
+  402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7,
+  review_after 2027-01-02, run ID). `SKILL.md` unchanged. Router Track 2
+  provenance snapshot updated to the new values.
+- **Excluded (unchanged):** `__pycache__/`, `.write-lock`. No other live
+  changes existed: every other diff is a merge-time edit (2026-11-14) or a
+  2026-11-16 sync adaptation — left untouched.

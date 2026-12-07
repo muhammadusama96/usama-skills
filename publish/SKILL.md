@@ -93,8 +93,8 @@ first.
   replacement and verify it live, then — and only then — deal with the original.
 - **Provenance preserved verbatim** in `social_publishing_instagram_cover/skill.yaml`:
   amends skill `social_publishing`, reviewed_revision
-  `9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb`, reviewed
-  2026-11-24, review_after 2026-12-24, rationale as written in the file. The base
+  `402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7`, reviewed
+  2026-12-03, review_after 2027-01-02, rationale as written in the file. The base
   skill itself is not in this repo — this amendment stands alone here.
 
 ## Track 3 — Viral Daily runbook (@viraldaily.official)
@@ -242,9 +242,9 @@ before relying on any limit.
 
 Source: `social_publishing_scheduled_browser_retry/` (2 files), added in the
 weekly sync of 2026-11-30. A learned-skill amendment to `social_publishing`:
-when a scheduled browser upload stops on "Verify it is you", retry it once in
-the main in-chat browser — after checking the live post and the signed-in
-account.
+when a scheduled browser upload stops on "Verify it is you" or a slider
+CAPTCHA, retry it once in the main in-chat browser — after checking the live
+post and the signed-in account.
 
 - **Check before you retry:** check the live channel/schedule first — retry
   only when the post is not live and no duplicate would result. Confirm the
@@ -252,8 +252,18 @@ account.
   a mismatch → stop and report it, do not switch accounts through a
   verification step.
 - **Never solve a verification check:** never enter a verification code, phone
-  number or password, and never clear a verification check yourself. If the
-  main browser also stops on verification, stop and report the exact step.
+  number or password, and never clear a verification check yourself — except a
+  TikTok slider CAPTCHA under the three-attempt rule below. If the main browser
+  also stops on any other verification, stop and report the exact step.
+- **TikTok slider CAPTCHA (the only exception, max 3 attempts):** look at the
+  picture first to find the gap or shape, then make one slow smooth continuous
+  drag — watch the piece, not the track, slow near the gap, release only when
+  edges and colors line up perfectly, circular shapes concentric. At most three
+  attempts on the same upload, then stop and tell the user; do not keep trying
+  or hand the browser over unasked. When any other verification stop appears,
+  stop, tell the user first, and hand the browser over; resume the same upload,
+  comment or follow after the user solves the check, without uploading a second
+  copy — check the live post before posting again.
 - **Carry the approved version unchanged:** the exact approved file, caption,
   title, description, tags and publication time — no change to the approved
   version. Use the browser in the latest chat; close previous browsers for the
@@ -261,10 +271,10 @@ account.
   post back before calling it done.
 - **Provenance preserved verbatim** in
   `social_publishing_scheduled_browser_retry/skill.yaml`: amends skill
-  `social_publishing`, reviewed 2026-11-27, review_after 2026-12-27, rationale
+  `social_publishing`, reviewed 2026-12-03, review_after 2027-01-02, rationale
   as written in the file. The base skill itself is not in this repo — this
   amendment stands alone here. The skill is a managed learned skill inside its
-  30-day measurement window (to 2026-12-27).
+  30-day measurement window (to 2027-01-02).
 
 ## What came from where
 
