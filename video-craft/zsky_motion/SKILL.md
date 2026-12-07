@@ -10,7 +10,7 @@
 
 - Lock relative height in the prompt when two characters appear together so their sizes stay consistent with the other clips.
 
-- Treat ZSky as the working free motion route for key shots where true motion matters.
+- Use tools-only programmed motion as the default for lantern anime videos and other videos, and use ZSky only when the user explicitly asks for true motion in that shot.
 
 - Do not retry the blocked built-in video generator for a motion shot and do not start Kaggle work for one.
 
@@ -68,6 +68,6 @@
 
 - Use Google Flow with Veo 3.1 for a small number of key shots when its setup is ready because it has no watermark and about five short clips a day.
 
-- Use ZSky first when you need many short clips because it has no credits and no daily cap.
+- Use ZSky only when the user explicitly asks for true motion and needs many short clips because it has no credits and no daily cap.
 
 - Use still images with Ken Burns motion only when true motion is not needed for that shot and say plainly that the shot is stills with motion, not real motion.
