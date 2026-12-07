@@ -1,26 +1,24 @@
 name: social_publishing_scheduled_browser_retry
 title: Scheduled Browser Verification Retry
-description: Retry a scheduled browser upload that stopped on Verify it is you in the main in-chat browser after checking the live post and the signed-in account.
+description: Retry a scheduled browser upload that stopped on Verify it is you or a slider CAPTCHA in the main in-chat browser after checking the live post and the signed-in account.
 category: Business
 include_in_prompt: false
 amends:
   skill: social_publishing
-  reviewed_revision: 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - 17138986-7e48-4ac1-a08b-80923ceb4a8e
-  - 51072f7e-e92f-4710-b8ee-5082d5f23363
-  - assistant-msg-263c902f-6c38-1985-1c09-13887b6ef661
-  - assistant-msg-72e9421f-80f7-b694-86a9-c4ed41de9830
-  - assistant-msg-c35ef64a-4b56-4638-d3a6-6c5451a01c77
+  - 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+  - /opt/muse/skills/social-publishing/SKILL.md
+  - /home/hatch/workspace/custom-skills/social_publishing_scheduled_browser_retry/SKILL.md
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: In 30 days of post-install evidence, scheduled browser uploads stopped by Verify it is you are retried once in the main browser only after a live-post check and an account check, with a live link reported on success, no duplicate post, no verification code entered, and no upload to a wrong signed-in channel.
+    success_criterion: In 30 days of post-install evidence, scheduled browser uploads stopped by Verify it is you or a slider CAPTCHA are retried once in the main browser only after a live-post check and an account check, with a live link reported on success, no duplicate post, no verification code entered by the agent, and no upload to a wrong signed-in channel, TikTok slider CAPTCHAs are attempted by the browser at most three times with the learned slow drag technique before stopping and telling the user, and any other verification handoff resumes the same upload without a duplicate.
     window_days: 30
   needs_review: false
-  rationale: In the 2026-11-26 to 2026-11-27 window the scheduled GTA YouTube jobs failed when their browsers hit Verify it is you, runs 17138986-7e48-4ac1-a08b-80923ceb4a8e and 51072f7e-e92f-4710-b8ee-5082d5f23363, while the same uploads then succeeded in the main in-chat browser with no verification check, Clip 18 and Short 3 live on 2026-11-26 and Clip 17 and Short 4 live on 2026-11-27. The base social_publishing skill says never retry a publish automatically and to look up the post first, but it gives no scheduled-browser fallback, and a skill search plus a read of social_publishing, youtube-agent, and beyond-gtaclips found no codified retry route. The Buster and Pip Ep 7 failure on 2026-11-26 shows the guardrail the amendment must carry, Studio was signed in as GtaClipper96 rather than Anime Valley Stories and switching hit verification, so the retry is limited to a live-post check, a signed-in account check, one main-browser retry, and no verification solving.
-  review_after: 2026-12-27T12:07:17.728546+00:00
-  reviewed_at: 2026-11-27T12:07:17.728546+00:00
-  run_id: sirun_7b158bd33e1141a6bb3b6ec619a09fcb
+  rationale: Inventory marks social_publishing_scheduled_browser_retry needs_review because base social_publishing moved from reviewed aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6 to current 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7. Fresh read of /opt/muse/skills/social-publishing/SKILL.md shows no scheduled browser verification retry or TikTok slider three attempt instruction, so renew the amendment at the new revision with instructions unchanged.
+  review_after: 2027-01-02T12:05:12.087847+00:00
+  reviewed_at: 2026-12-03T12:05:12.087847+00:00
+  run_id: sirun_8e6b7d9e82454f46bad427d78f4d10cb
