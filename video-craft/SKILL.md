@@ -36,16 +36,22 @@ the shared rules. When this file and a sub-skill disagree, the scoped rule in
   you do not have one, ask for it or write the line without it. (Stated once
   here; the same rule appeared in youtube-agent, the Beyond trio and
   ai-creators-lessons — all point here now.)
-- **Current build default: FilmCraft-from-scratch, Part 7.** Every scheduled
-  video is built from scratch in FilmCraft through the Part 7 process: parallel
-  agents (script, voice, poster/banner, clips, captions, metadata), cloned voice
-  Whisper-checked, captions burned, poster + subscribe banner bookends fresh per
-  story. The older built-in video-generator chained-clip method is **HISTORICAL /
-  superseded**: that generator is blocked (lasting 403, country/region) and
-  Kaggle was abandoned by the user 2026-11-14. `sumi/references/green-valley-playbook.md`
-  and `sumi/references/real-anime-video-loop.md` carry a HISTORICAL banner at the
-  top and are kept as the record of what was proven — do not follow them as the
-  build route.
+- **Current build default: the v10 standard (Dec 2026).** Every anime video
+  is built to `sumi/references/v10-standard.md` — from-scratch frame-by-frame
+  drawings with drawn mouths, 10–11 frame holds per drawing (~3 drawings/s),
+  30 fps — assembled through the FilmCraft-from-scratch Part 7 process:
+  parallel agents (script, voice, poster/banner, clips, captions, metadata),
+  cloned voice Whisper-checked, captions burned, poster + subscribe banner
+  bookends fresh per story. The traced-master method is now a FALLBACK, used
+  only when the user explicitly asks for it. The older built-in
+  video-generator chained-clip method is **HISTORICAL / superseded**: that
+  generator is blocked (lasting 403, country/region) and Kaggle was abandoned
+  by the user 2026-11-14. `sumi/references/real-anime-video-loop.md` is
+  DEMOTED (the user's call, 2026-12-05) and is kept as the record of what was
+  proven — do not follow it as the build route.
+  `sumi/references/green-valley-playbook.md` remains the story/series
+  reference; where it conflicts with the v10 standard on clips, motion,
+  mouths, overlay, assembly or verification, the v10 standard governs.
 - **Character consistency is a mandatory check.** Compare the same character
   across every shot (relative height, build, face, clothes) and every clip's
   rendering style/quality side by side. Lock relative height in every clip
@@ -96,6 +102,12 @@ story, direction, artwork, animation, narration, local sound and review.
   2026-11-01): `sumi/references/green-valley-playbook.md` — gentle story, character
   movement, supplied voice, synced captions and music. The girl in Green Valley
   stays unnamed.
+- **v10 standard is the DEFAULT for all anime videos** (user decision
+  2026-12-05): `sumi/references/v10-standard.md` — from-scratch frame-by-frame
+  drawings with drawn mouths, 10–11 frame holds per drawing, 30 fps, 2,258
+  frames for a 75.27 s film, −14 LUFS. It supersedes the traced-master default
+  where they conflict; the 24-drawings-per-second smoother option is REMOVED
+  (disproven by Clip B, MAD 37.86, Dec 2026 jury).
 - **Standard procedure, every video:** (1) title/poster frame first — the
   poster is the hook (POSTER HOOK RULE, 2026-11-15, from Kallaway): the most
   shocking single frame + a 3–5 word bold overlay that IS the contrast, voice
@@ -229,9 +241,11 @@ original artwork in the three Sumi styles.
 ## Track 6 — ZSky motion clips (zsky_motion)
 
 Source: `zsky_motion/` (2 files), added in the weekly sync of 2026-11-23.
-The working free route for true motion in key shots: image-to-video clips
+The free route for true motion in key shots: image-to-video clips
 from ZSky (https://zsky.ai/), no credits, no daily cap, 5 seconds per clip.
-Use it when a shot needs real movement; stills with Ken Burns motion are
+Use it ONLY when the user explicitly asks for true motion in that shot (user
+decision 2026-12-01 — the lantern scene order); the default for lantern and
+other videos is tools-only programmed motion. Stills with Ken Burns motion are
 only for shots where true motion is not needed, and say so plainly.
 
 - **Prompt rules:** repeat the locked character description and the locked
@@ -260,10 +274,10 @@ only for shots where true motion is not needed, and say so plainly.
 
 | Original skill | Files | Lives at | Role in this merged skill |
 | --- | --- | --- | --- |
-| sumi | 230 | `sumi/` | Track 1 — story films, playbook, three styles |
+| sumi | 231 | `sumi/` | Track 1 — story films, playbook, three styles |
 | herk-edit-kit | 126 | `herk-edit-kit/` | Track 2 — reel edits, house numbers |
 | rea-video | 10 | `rea-video/` | Track 3 — reverse-engineering (Chinese originals) |
 | ai-creators-lessons | 1 | `ai-creators-lessons/` | Track 4 — creator lessons (Nate / Sirio / Jeff) |
 | sumi-svg | 8 | `sumi-svg/` | Track 5 — SVG art, three style guides |
 | zsky_motion | 2 | `zsky_motion/` | Track 6 — ZSky true-motion clips |
-| **Total** | **377** | | |
+| **Total** | **378** | | |

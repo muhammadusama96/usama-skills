@@ -115,3 +115,69 @@ under their original names.
   re-scrubbed. No other live changes existed: every other diff is a
   merge-time edit (2026-11-14) or a 2026-11-16 sync adaptation — left
   untouched.
+
+## Weekly sync — 2026-12-07
+
+- **sumi synced — the v10 standard is now the default (user decision
+  2026-12-05).** New file `sumi/references/v10-standard.md` (130 lines):
+  from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame holds
+  per drawing (~3 drawings/s), 30 fps, 2,258 frames for a 75.27 s film,
+  −14 LUFS. Synced into `SKILL.md`: the new "v10 standard — DEFAULT"
+  section, the traced-master method demoted to FALLBACK (full section kept),
+  the real-anime video loop DEMOTED (use only when a real video-generation
+  route becomes available), the 24-drawings-per-second smoother option
+  REMOVED (disproven by Clip B, MAD 37.86), the tools-only motion style
+  section (approved 2026-12-01, scoped as the layer vocabulary, not a
+  complete-film method). Synced references: `dialogue-and-lip-sync.md`
+  (wedge-mouths section — the proven lip-sync route for profile masters),
+  `living-frames.md` (traced-master base + float-resample + blink rules),
+  `motion-detail.md` (traced-master default wording, 24-drawings offer
+  deleted, short-clip rule), `real-anime-video-loop.md` (DEMOTED title +
+  status note), `green-valley-playbook.md` (v10 banner at the top — the
+  playbook remains for story/series structure; v10 governs where they
+  conflict). The merge-time HISTORICAL banners on the playbook and the loop
+  are REPLACED by the live files' own status notes, which now say the same
+  thing more currently — nothing is lost, the record is kept whole.
+  Re-scrubbed on copy: the Kaggle account name + notebook URL the live
+  `SKILL.md` carries stay removed. "Usama" → "the user" adaptation applied
+  throughout, as in prior syncs. Router updated: shared-rules build default
+  is now the v10 standard, Track 1 gains the v10 bullet, "What came from
+  where" sumi 230 → 231 files (total 377 → 378).
+- **Known discrepancy (recorded, not hidden):** the live loop file's status
+  note still says "The default for dialogue films is now the traced-master
+  method", while the live `SKILL.md` (updated later the same day) says v10
+  is the default and traced-master is the fallback. The merged copy mirrors
+  the live files as-is; the fix belongs in the live skill, not here.
+- **zsky_motion synced:** demoted to explicit-request-only (user decision
+  2026-12-01 — tools-only programmed motion is the default for lantern and
+  other videos; ZSky only when the user explicitly asks for true motion).
+  `SKILL.md` + `skill.yaml` (review metadata renewed 2026-12-01,
+  review_after 2026-12-31). No secrets in either file. Router Track 6
+  updated.
+- **Held back, not published: the 14 official Remotion skills
+  (`remotion-*`).** Installed live 2026-11-30 21:43 from
+  `remotion-dev/skills` (public repo, 8,912 stars): a router
+  (`remotion-best-practices`, which embeds REFERENCE.md copies of the other
+  13) plus 13 standalone skills — create, markup, studio, render, maps,
+  elements, captions, saas, interactivity, docs, license, upgrade,
+  multimedia (~270 files, ~1.6 MB). Held back for two reasons: (1) the
+  upstream repo carries NO licence file, so the terms for republishing its
+  content verbatim in a third-party public repo are unconfirmed — same
+  caution as `anthropic-craft`; (2) placing 14 skills needs a call on the
+  5-skill cap (a 6th merged skill vs a video-craft track). NOT in this tree,
+  NOT in the weekly diff map; recorded here so a future run picks them up
+  once the licence/placement call lands. The `remotion-license` skill inside
+  the pack is about Remotion's own commercial licence, not the skills'
+  licence.
+- **Held back, still: `anthropic-craft` + the sumi "Anthropic craft"
+  section.** No licence confirmation has landed. The section is still in
+  the live sumi `SKILL.md` and is still NOT synced (removed on copy again
+  this run); syncing it would leave dangling links to files not in the
+  repo.
+- **Held back, still: `beyond-gtaclips`.** Still awaiting Beyond Tahir's
+  written permission. Its live `SKILL.md` changed 2026-11-30 15:03 (after
+  the last run) — the change is not synced; the hold covers the whole skill.
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
+  219 MB, generated media), `__pycache__/`, `.write-lock`. No other live
+  changes existed: every other diff is a merge-time edit (2026-11-14) or a
+  2026-11-16 sync adaptation — left untouched.
