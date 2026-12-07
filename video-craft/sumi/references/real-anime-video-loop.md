@@ -1,23 +1,21 @@
-> **HISTORICAL — SUPERSEDED (merge note, 2026-11-14).** This file still describes
-> the built-in video-generator chained-clip method as the working method. That
-> generator is BLOCKED (lasting 403, country/region) and Kaggle was ABANDONED by
-> the user 2026-11-14. The current default is the **FilmCraft-from-scratch Part 7
-> process** — see the merged skill root `SKILL.md`, Track 1. This file is kept
-> whole as the record of what was proven; do not follow it as the build route.
+# Real-anime video loop — DEMOTED, the user's call 2026-12-05
 
-# Real-anime video loop — DEFAULT, Green Valley, 2026-10-31
-
-This is the DEFAULT animation route in the Sumi skill, by the user's
+This was the DEFAULT animation route in the Sumi skill, by the user's
 decision on 2026-10-31 ("do it as a default"), written from what actually
 worked in "The Girl from the Green Valley" (1-minute version, intervals 1-2).
-For new films with character movement, use this route first. The older
+It is demoted as of 2026-12-05: use this route when a real video-generation
+route becomes available (built-in video generation is currently blocked,
+403, country/region). The default for dialogue films is now the
+traced-master method (SKILL.md, standing policy Dec 2026). For new films with character movement, use this route first ONLY once video generation works again. The older
 Sumi image/pose workflow is now the fallback, used only when the user
 explicitly asks for it. Never use payment, a paid sign-in, or public
 sharing without a separate approval.
 
 ## When to use this route
 
-Use it by default for character movement. Do not start with still
+**Status (Dec 2026, the user's call applied):** this route cannot currently be executed — built-in video generation is blocked (lasting 403, country/region), and the loop needs generated video clips. Its blanket ban below — "Do not start with still pictures with a camera zoom" — is now false in blanket form: Clip A proves a still + zoom CAN be the smooth base, provided it is one traced master, sub-pixel resampled, with acting layered on top (MAD 0.98/1.72, jury 2–1 PASS conditional). What the evidence does NOT overturn: the loop's character lock, style lock, ground-level framing, story order, caption-sync and viewer-gate rules — all still valid, and all carried into the traced-master policy in SKILL.md.
+
+Use it when a video-generation route is available. Do not start with still
 pictures with a camera zoom, or with pose cycles: cycling still
 drawings, even with mouth-only edits, reads as glitchy, with sliding feet,
 a walk repeating every half second, and hair/clothes/background frozen.

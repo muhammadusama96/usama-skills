@@ -1,12 +1,6 @@
-> **HISTORICAL — SUPERSEDED (merge note, 2026-11-14).** This file still describes
-> the built-in video-generator chained-clip method as the working method. That
-> generator is BLOCKED (lasting 403, country/region) and Kaggle was ABANDONED by
-> the user 2026-11-14. The current default is the **FilmCraft-from-scratch Part 7
-> process** — see the merged skill root `SKILL.md`, Track 1, and the Part 7 block
-> appended at the end of this file (2026-11-15). This file is kept
-> whole as the record of what was proven; do not follow the old method as the build route.
-
 # Green Valley Playbook — compiled knowledge for making this kind of video
+
+> SUPERSEDED FOR ANIMATION (the user's order Sat 2026-12-05): the [v10 standard](v10-standard.md) is now the default for ALL anime videos — from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame holds, 30 fps. The old way (stills + Ken Burns, recuts, traced-master, the old overlay timing) was removed from the system the same day. This playbook REMAINS for story/series structure, character and series facts, and the lessons that still hold — but where it conflicts with the v10 standard on clips, motion, mouths, overlay, assembly or verification, the v10 standard governs.
 
 Purpose: so the next story film like "The Girl from the Green Valley"
 is made in one straight run from this playbook, without repeating the
