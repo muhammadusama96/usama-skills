@@ -10,10 +10,14 @@ Version 1.0.1. A guided local film studio with exactly **Sumi Original, Sumi Lig
 ## Load only what the task needs
 
 - **First use / setup:** [first-run flow](references/first-run-flow.md). Use the separate SVG, ElevenLabs or Voicebox companion only when that route is selected.
-- **New film:** ask missing duration, then narrator/dialogue/both. Offer [story-writing help](references/story-writing.md) before [director workflow](references/director-workflow.md), then [scene-first production](references/scene-first-workflow.md) and the chosen style below. Ask only missing questions; retain earlier authorization for the same scope. Follow [per-video motion, image-call and lip-sync choices](references/motion-detail.md) before artwork: images offer default versus smoother up to 24 actual pose/in-between drawings per animated second; SVG retains its default without that prompt. Show and approve each separate image call/batch budget; increased frame detail can require more calls/tokens/time. Confirm visible-dialogue lip-sync for each film.
+- **New film:** ask missing duration, then narrator/dialogue/both. Offer [story-writing help](references/story-writing.md) before [director workflow](references/director-workflow.md), then [scene-first production](references/scene-first-workflow.md) and the chosen style below. Ask only missing questions; retain earlier authorization for the same scope. Follow [per-video motion, image-call and lip-sync choices](references/motion-detail.md) before artwork: for dialogue films the default is the [v10 standard](references/v10-standard.md) (from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame holds per drawing) — do NOT offer "smoother, up to 24 drawings per second": Clip B proved 24 independently generated drawings/s measures MAD 37.86, top of the boil range; density makes the boil faster, not smaller. Show the shot/master budget instead of a drawing-count ladder. SVG retains its default without that prompt. Show and approve each separate image call/batch budget; increased frame detail can require more calls/tokens/time. Confirm visible-dialogue lip-sync for each film.
 - **Revision:** read the project's latest direction/review and inspect the affected sources before editing. Reuse compatible art, takes, code and sound. [Reuse and context](references/reuse-and-context.md) covers cache/provenance and selective reads.
-- **Implementation:** [Real-anime video loop](references/real-anime-video-loop.md) is the DEFAULT animation route for new films with character movement (user decision, 2026-10-31). Preserve a suitable existing renderer for stills/titles where needed. The older Sumi image/pose-cycle route is now the fallback, used only if the user explicitly asks for it.
+- **Implementation:** for dialogue films the DEFAULT animation route is the [v10 standard](references/v10-standard.md) (from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame holds). The [real-anime video loop](references/real-anime-video-loop.md) is the route when a real video-generation route becomes available (the user's call, 2026-12-05 — built-in video generation is blocked, 403). Preserve a suitable existing renderer for stills/titles where needed. The traced-master method and the older Sumi image/pose-cycle route are now fallbacks, used only if the user explicitly asks for them.
 - **Review/delivery:** [production review](references/production-standard.md), the [portable physics gate](references/physics-gate.md) for new character actions, and [delivery](references/delivery-dashboard.md). Do not infer approval from a helper or packaging step.
+
+## v10 standard — DEFAULT for all anime videos (user decision 2026-12-05)
+
+the user approved the lantern v10 film ("The Lantern on the Old Stone Bridge", from-scratch slow build) and ordered its settings used on ALL anime videos from now on. The full standard — every setting, every step — is in [v10 standard](references/v10-standard.md). It supersedes the traced-master default where they conflict: from-scratch frame-by-frame drawings with drawn mouths (not one master + programmatic layers + wedge mouths), 10–11 frame holds per drawing (~3 drawings/s), 30 fps, 2,258 frames for a 75.27 s film, painted watercolour-anime in the series register, 4-line blinking overlay, −14 LUFS. The small points to improve next time are listed at the end of that file — apply them on the next build.
 
 ## Three styles; images first
 
@@ -21,7 +25,7 @@ Version 1.0.1. A guided local film studio with exactly **Sumi Original, Sumi Lig
 - **[Light](references/styles/sumi-light.md):** colourful brush-and-ink romance, children's/general stories and documentaries; readable action and explanation, story-selected washes.24 fps, paired character states up to 12 changes/s.
 - **[Dark](references/styles/sumi-dark.md):** horror, mystery and dark stories; large splash-built forms, neutral ink with selective dark red, stronger motivated camera/face/detail reveals.24 fps, paired character states up to 12 changes/s.
 
-These are default motion clocks; the explicitly approved image-route smoother option in [motion detail](references/motion-detail.md) can use 24 actual pose/in-between drawings per animated second while keeping Original’s 30fps or Light/Dark’s 24fps output. This requires source artwork, connected performance and review, not just changing FPS. These are recommendations, not genre restrictions. All three need cinematic direction and complete storytelling. Preserve each identity; Dark is not a recoloured Light. Older style names are internal historical mechanisms, not extra menu choices. Consult [catalogue history](references/animation-categories.md) only when recovering a technique or resolving an old project.
+These are default motion clocks. The image route for dialogue films is the [v10 standard](references/v10-standard.md): from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame holds per drawing (~3 drawings/s). The 24-drawings-per-second smoother option is REMOVED — disproven by Clip B (MAD 37.86, Dec 2026 jury). Output fps (30 Original / 24 Light-Dark) is unchanged; it is an output clock, not a drawing count. the user's standing intent behind the old option — "smoothness first, effort not capped" (Fri 2026-12-04) — stands unchanged; only the mechanism changed. These are recommendations, not genre restrictions. All three need cinematic direction and complete storytelling. Preserve each identity; Dark is not a recoloured Light. Older style names are internal historical mechanisms, not extra menu choices. Consult [catalogue history](references/animation-categories.md) only when recovering a technique or resolving an old project.
 
 Default to the selected callable image tool, connected image provider or supplied art. SVG is the user's explicit choice or a disclosed fallback when image generation is unavailable; follow [image capability](references/image-capabilities.md). Do not silently downgrade a painted film. A comparison sample is optional: one image of the same scene in all three styles, after the user asks for it. Do not generate all three films by default.
 
@@ -171,10 +175,51 @@ caption, description, or comment on any platform. Any script, caption
 or description that speaks badly of Saudi Arabia FAILS the gate and
 must be fixed before upload.
 
-## Real-anime video loop — DEFAULT, user decision 2026-10-31
+## Traced-master method — FALLBACK (superseded by the v10 standard, Dec 2026)
 
-For any new Sumi film with character movement, DEFAULT to the method in
-[real-anime video loop](references/real-anime-video-loop.md): chained
+Proven by the lantern smoothness tests (Clips A/B/C, Fri 2026-12-04) and the acting prototype (Sat 2026-12-05), jury ADOPT 3–0. Full record: `~/workspace/research_notes/making-videos-new-learnings-jury-20261205/report.md`. SUPERSEDED Sat 2026-12-05 by the [v10 standard](references/v10-standard.md) (the user's order — v10 is the default for ALL anime videos from now on; the old way was removed from the system the same day). This method is now a FALLBACK, used only when the user explicitly asks for it. Where it conflicts with the v10 standard, the v10 standard governs.
+
+### Method
+
+1. **One approved master drawing per shot** (not per beat — a beat contains several framings; each framing needs its own master). Every frame is derived from that master in code (NumPy/PIL or equivalent). No character or background pixel is ever regenerated. Zero fresh generations per frame.
+2. **Layers, all source-derived:** (a) sub-pixel camera move — slow push-in / pull-back / drift, smoothstep eased (proven: 1.000 → 1.035 over 6 s, centred on the story object, e.g. lantern (630,350); crop window clamped inside the master); (b) lantern/light glow pulse and ignition ramp; (c) procedural atmosphere that never touches faces (fireflies ≤ 14 points, sky/river only, max +55 levels; valley lights); (d) bounded, tapered micro-warps on loose cloth/hair ends only (≤ ~2.2 px, displacement tapered to 0 at patch borders; faces, hands, lantern, bridge, feet untouched); (e) programmatic wedge mouths for dialogue (see [dialogue-and-lip-sync](references/dialogue-and-lip-sync.md)); (f) ignition ramp for the lantern-catching beat.
+3. **Face map FIRST, before any acting.** Measure the master: face boxes, eye boxes (count the visible eyes — the lantern master has one per character), mouth geometry (slit vs notch, true corner, gap width), lantern box/centre. The face map decides the mouth method: profile faces get wedges; a frontal mouth oval must not be pasted onto a profile face. Record the map (`face-map.json` + labelled image) in the shot folder. No acting is built before the map exists.
+4. **Short-clip rule (standing user order).** Build a 5–8 s test clip of the hardest shot first (6 s for motion/base, 12 s for acting/dialogue), on the real master, with the real voice. Gate it. Full length only after the short clip passes its gate AND the user approves it. Never commit a full film to an un-gated method. Max 3 fix rounds per proof, then escalate to the user.
+5. **Inter-master continuity is a separate gate item.** The boil can be gone *within* shots and return *between* them as jump cuts. A master drawn with the lantern already lit cannot serve an ignition beat; that beat needs its own unlit master.
+6. **Pacing/speed is a gate check on every film.** The film must read calm at normal speed, not just pass motion numbers.
+
+### Bars (measure on the delivered mp4, canonical scale 1280×720 RGB-mean; state the method with every number)
+
+- **Smoothness (base clip):** whole-frame inter-frame MAD mean ≤ ~1.5, max ≤ 3.0, **0 steps > 3.0**. Report the per-step *distribution*, never the mean alone: count steps < 0.1 and steps > 3.0; mid-clip steps must all move. Max step-to-step MAD change ≤ ~0.5. Steps < 0.1 are acceptable ONLY in the first/last ~0.1 s where a smoothstep ease starts/ends at zero velocity. First-vs-last MAD is total drift, not smoothness evidence — never quote it as such. Boil reference band: ~20–40.
+- **Acting clip (with captions/overlay):** whole-frame MAD mean ≤ ~0.8, and **every step > 2.0 must be attributed** to a hard caption on/off or overlay fade-in (list step, cause, .ass time). Largest non-caption step < 1.7. Face-region MADs reported separately.
+- **Motion floor:** a clip with no primary acting is a living still, not a film shot, however low its MAD. Every beat lists its primary acting (mouth cycle / blink / ignition / head or gaze move / arm or body move) with timestamps.
+- **Mouths:** off-face footprint ≤ 10% for every shape, measured BOTH ways (adjacent-frame luma-diff footprint < −20 vs the traced face edge AND analytic mask ≥ 0.11) — the footprint governs. Anchor exactly on the true mouth corner; centroid vertical offset ≤ 2 px (horizontal is the gap direction, unbounded by this figure). Open dark-frac ≥ 2× closed and darkest-10 ≥ 20–25 luma darker. Fresh Whisper run: 100% of words within 0.02 s of the voice timings; onset lag ≤ 6 frames, mouth never leads; zero round frames outside a round window (both speakers); min run 2 frames.
+- **Ignition:** lantern-core luma rise ≥ +25 over ≤ 2.0 s, in even steps (proven: 155.6 → 174.0 → 192.3), then breathing, not a switch. Glow amplitude 0 → full over ~1.5 s (smoothstep); radial falloff σ=185 px about the lantern centre, gold (255,190,90); core ellipse σ=(62,100), peak +10 × (1.0,0.75,0.35).
+- **No black:** `blackdetect` 0 segments; edge strips clean. Clamp every zoom crop window inside the master.
+- **Provenance:** gate/jury must verify the SHA-256 of the **delivered** file before judging, with their own decoder (not the builder's script), and state which sha they certified. A gate written against a superseded sha certifies nothing.
+- **Honest limits in every report:** what the clip is NOT (living still vs animated moment; wedge vs drawn mouth; brightening vs true ignition), what was not watched at normal speed, what thresholds were used.
+
+### Forbidden moves (each proven to fail — do not attempt)
+
+1. **PIL.crop float zoom** — PIL truncates the float crop box to integers, producing a hold–jump–hold judder (Clip A's first gate FAIL: 50 steps > 3.0). Use float-coordinate bilinear sampling for every zoom/pan.
+2. **/tmp staging** — /tmp is a 512 MB tmpfs and the user quota bites separately; it filled mid-build twice. Stage frames on the home disk or stream straight to ffmpeg.
+3. **24 drawings/s (or any density) as a boil cure** — Clip B measured MAD 37.86. Density of independently generated drawings makes the boil faster, not smaller. Density helps only as connected in-betweens of one pose, never as independent generations.
+4. **Holds + camera drift as a scene's main motion** — Clip C (MAD 4.02) proves the boil is gone and the eye proves it is a slideshow. Holds + push-in + glow are a *layer* (or a deliberate still beat, e.g. a held poster moment), never the scene's motion.
+5. **Donor mouths across sheets, scale or angle** — donor open mouths fail (MAD 39.275, 2.3× scale mismatch, pink tongue blob). Donor patches are allowed ONLY same-sheet / same-scale / same-angle AND only to *close* a mouth (v7: 11 flickers fixed, MAD 0.034–0.067) — never to *create* an open mouth.
+6. **Programmatic blinks** (gradient fill or skin-fill) — eye-box MAD 59–64, smear both times. Leave blinks out unless a hand-drawn closed lid exists. Never deform an eye into a blink without a supported closed-lid drawing/rig.
+7. **2D warp head turns / pose changes** — ±1.5° rotation: face MAD 11.6, neck shears; feature shift: floating eye + halo. A tilt is not a turn. Pose change = second master (cut/dissolve, continuity-gated) or hand-drawn frames.
+8. **Image-edit pose changes** — v7 Job 1b redrew the whole panel (face MAD ~30) and was abandoned rather than faked.
+9. **Re-enlarging Ayaan's mouth** to "make it read" — enlargement is what pushed it off the face (66% off-face at 16×9). Readability comes from sitting in the gap, not size.
+10. **Fresh redraws for acting** — any acting that re-draws a feature reintroduces the boil the base exists to kill, and must pass the short-clip proof on its own before it touches a film.
+11. **Claiming a method from a headline mean** — a low mean with frozen stretches is the exact failure Clip A's first gate caught. Distribution + shift estimation + eye check, every time.
+
+### Still unproven (open R&D — do not build on these without their own gated proof)
+
+Blinks by any method; head turn / gaze shift (iris-only shift untested; second-master cut untested); body acting (arm raise, walk, hands); multi-master continuity across a full beat; 75 s stamina / pacing at full length; wedge mouths on other faces/angles; true ignition from an unlit master. The next tests, in order: multi-master continuity, then full-length pacing by real-time playback viewing, then the small-shape ring fix (thin the ring on Ayaan's small shape only — one fix round remains), then unlit-master ignition, then blink/gaze/tilt R&D.
+
+## Real-anime video loop — DEMOTED, the user's call 2026-12-05
+
+Use the method in [real-anime video loop](references/real-anime-video-loop.md) when a real video-generation route becomes available — NOT as the default while built-in video generation is blocked (403). The default for dialogue films is the v10 standard above. The loop's method, when usable: chained
 10-second video clips with one locked character description repeated
 verbatim in every prompt, chained snapshots, a locked watercolour-anime
 style checked against a reference frame (reject any realistic-looking
@@ -186,11 +231,40 @@ delivery. Film
 length (user decision 2026-11-05, full record in the playbook,
 section 12): 5 minutes is a target, not an exact length — if the voice
 and script need more pictures, add more clips and let the film run
-longer. Do NOT start with still pictures with a camera zoom, or with pose-cycle walk
-sheets, as the default — those failed the user's real-anime bar in
-Green Valley and are now the fallback only, used when the user
+longer. Its old blanket ban — "do NOT start with still pictures with a camera zoom" — is false in blanket form: Clip A proves a still + zoom CAN be the smooth base, provided it is one traced master, sub-pixel resampled, with acting layered on top (MAD 0.98/1.72). Pose-cycle walk
+sheets remain the fallback only, used when the user
 explicitly asks for the older Sumi image/pose route. Payment, a paid
 sign-in, or public sharing still need separate approval.
+
+**Dated conflict note (Dec 2026 jury — the user's call, do not rewrite this default unilaterally):** this default conflicts with the Dec 2026 evidence in two places. (1) The route cannot currently be executed: built-in video generation is blocked (lasting 403, country/region), and the loop needs generated video clips. (2) Its blanket ban — "Do not start with still pictures with a camera zoom" — is now false in blanket form: Clip A proves a still + zoom CAN be the smooth base, provided it is one traced master, sub-pixel resampled, with acting layered on top (MAD 0.98/1.72, jury 2–1 PASS conditional). What the evidence does NOT overturn: the loop's character lock, style lock, ground-level framing, story order, caption-sync and viewer-gate rules — all still valid, and all carried into the traced-master policy above. Recommendation (jury): demote the loop to "the route when a real video-generation route becomes available" and make the traced-master method the default for dialogue films — put it to the user once, briefly, alongside a useful update.
+
+## Tools-only motion style — APPROVED, user decision 2026-12-01
+
+the user approved the lantern scene demo's style ("good, this style is
+good") and ordered it applied to ALL lantern anime videos and ALL other
+videos, until real motion video (AI video generation) becomes available.
+The style: programmed motion from our own tools only — Remotion /
+HyperFrames + GSAP over locked stills: slow camera travel / push-in /
+pull-back, flickering lantern glow, procedural firefly particles, valley
+lights twinkling on one by one, layered parallax. Reference build:
+~/workspace/films/green-valley/lantern-scene/lantern-scene-TOOLS-ONLY-FINAL-V4.mp4
+(75.3 s, gate SHIP 12/12). Known limit, stated honestly every time:
+the characters do not walk with moving legs — never fake it or claim
+otherwise. When a real motion-video route becomes available (e.g. Google
+Flow setup, ZSky sign-in), switch to it and tell the user.
+
+**Scope qualification (Dec 2026 jury):** the approval stands as the
+LAYER vocabulary — push-in, glow, fireflies, valley lights, parallax —
+which is exactly the layer set of the proven traced-master method
+above. It does NOT stand as a complete-film method on its own: the
+tools-only V4 demo was judged "characters frozen stills, lips never
+move", and Clip C proved holds + camera = slideshow, not motion (MAD
+4.02, eye verdict). Any video using only these layers, with no acting,
+FAILS the "living still" rule in the traced-master policy. No user
+decision needs reversing — the approval's own known limit ("the
+characters do not walk") already concedes the gap; this note only
+writes the scope down so a future build does not read "applied to ALL
+videos" as "layers alone are a film".
 
 ## Kaggle video generation — ABANDONED 2026-11-14, RECORD ONLY, do NOT use
 
@@ -216,7 +290,7 @@ the user approved Letters Part 7 ("that is good video") and ordered this process
 1. **Divide first (Divide Rule).** A coordinator splits the build among parallel agents, each owning one independent piece at the same time: script, cloned voice, poster frame, subscribe banner, clips (one agent per clip or clip set), captions, metadata/publish pack. Only truly dependent steps stay sequential: assembly needs narration + clips; the gate needs the assembled video.
 2. **Build from scratch, never reuse.** Every clip, poster and banner is made fresh for this story — no clips reused from earlier parts/films, no reused poster/banner. Character and style locks are repeated verbatim in every clip brief (relative height locked, e.g. "Bruno a head and shoulders taller than Buster"; watercolour-anime style lock; ground level only).
 3. **Voice:** the user's cloned voice (Chatterbox Turbo, local), sentence by sentence, Roman Urdu for Urdu lines, always transcribe-checked with Whisper (`--language ur` for Roman Urdu, never forced English) before assembly. His own Voicebox recording, if supplied before a run, is used instead. Narration direction (the user 2026-11-15, from Mino Lee + AniThing): write and deliver the narration for ONE real listener — a specific person, FaceTime energy, calm, like telling a friend a story, never loud or performative. Write the script in speaking tone with pauses and punchline beats marked; the voiceover must sound like a person talking, not reading. **Chatterbox runs must be STAGGERED, never parallel:** each Chatterbox generation holds ~3 GB RAM, and parallel runs on this 6 GB VM OOM-kill each other in rotation (exit 137) — seen 2026-11-15 when three poster-hook agents generated voice at once. One voice generation at a time; the others wait. **Low-memory fallback (2026-11-24, proven on Letters Part 16 + Green Valley Part 7):** when free RAM stays below the ~2.5 GB the full Chatterbox load needs (the host balloon can hold ~5.8 GB of 7.9 GB), do NOT wait for a free window and do NOT ask the user to record — use the split-phase route instead: meta-device loader (`~/workspace/voice-clone-local/lowmem_load.py`), one submodule per process — Phase A conditionals (`part16_conds.pt`, reusable across lines/parts), Phase B T3 tokens, Phase C S3Gen wav — each phase peaks ~1.2–2.1 GB. Scripts live in `~/workspace/voice-clone-local/` (part16_fallback_phaseB/C.py, part7_s06_phaseB/C.py). Gotcha: the Perth watermark returns a 1-D array — use `wav.shape[-1]`, not `wav.shape[1]`.
-4. **Assembly in FilmCraft.** FilmCraft v0.20.1 at `~/workspace/filmcraft/` (`filmcraft-cli` headless). Timeline: poster 0–3 s + story clips + subscribe banner last, captions burned, voice + music mixed, loudness to −14 LUFS. Gotchas (proven): set bitrateMode "crf" + crf 23 (crf alone is IGNORED — default 20 Mbps bloats the file); captions need burnCaptions: true or they stay a separate track; mixed resolutions letterbox, so re-encode clips consistently first. Speed on this VM (~1.5 CPU, no GPU) is ~11 fps render — ffmpeg is ~50x faster for plain joins, so use ffmpeg for a plain join only; use FilmCraft whenever the video needs timeline work (transitions, styled captions, voice/music mix, loudness).
+4. **Assembly in FilmCraft.** FilmCraft v0.20.1 at `~/workspace/filmcraft/` (`filmcraft-cli` headless). Timeline: poster 0–3 s + story clips + subscribe banner last, captions burned, voice + music mixed, loudness to −14 LUFS. Clip building, overlay and assembly follow the [v10 standard](references/v10-standard.md) — where the steps below conflict with it, the v10 standard governs. **Like/Follow/Subscribe overlay (the user 2026-12-05, standing — v10 standard):** four stacked lines LIKE / COMMENT / FOLLOW / SUBSCRIBE, 30 pt bold white, red bar on the left, left side, whole video, blinking 2.5 s out of every 10 s. Full spec in the v10 standard §8. The old timing (first at 1:30, then every 1:30) and the old single-line text are REMOVED. Exception: Psyopanime only (brief forbids overlays/CTAs). Gotchas (proven): set bitrateMode "crf" + crf 23 (crf alone is IGNORED — default 20 Mbps bloats the file); captions need burnCaptions: true or they stay a separate track; mixed resolutions letterbox, so re-encode clips consistently first. Speed on this VM (~1.5 CPU, no GPU) is ~11 fps render — ffmpeg is ~50x faster for plain joins, so use ffmpeg for a plain join only; use FilmCraft whenever the video needs timeline work (transitions, styled captions, voice/music mix, loudness).
 5. **Self-check before delivery.** The coordinator checks the assembled video itself at 10+ timestamps (words vs picture, character height/build/face/clothes across every shot, clip style/quality side by side, voice level in every segment, no silence gaps, no double characters, no sliding feet) and fixes flaws silently — never deliver a flawed version. Then the FULL ten-agent + jury gate runs (parallel reviewers, then jury); upload only jury-PASS videos.
 6. **Do NOT use Kaggle, do NOT retry the blocked built-in video generator.** Muse video generation is blocked (lasting 403, country/region). Kaggle was proven (Wan 2.1) then ABANDONED by the user Sat 2026-11-14 ~01:43 ("leave Kaggle") — its session died and all clips were lost. The section below is kept as a record only; it is NOT the build route.
 
