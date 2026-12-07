@@ -210,3 +210,54 @@ to GitHub.
   No other live changes existed: every other diff between the live skills
   and this tree is a merge-time edit (2026-11-14) or a 2026-11-16 sync
   adaptation — left untouched.
+
+## Weekly sync — 2026-12-07 (fifth run under the merged layout)
+
+- **Synced (live changes since 2026-11-30):**
+  `video-craft/sumi/SKILL.md` + `references/v10-standard.md` (NEW, 130
+  lines) + `references/dialogue-and-lip-sync.md` (wedge mouths),
+  `references/living-frames.md`, `references/motion-detail.md`,
+  `references/real-anime-video-loop.md` (DEMOTED),
+  `references/green-valley-playbook.md` (v10 banner) — the v10 standard
+  (user decision 2026-12-05) is now the default for ALL anime videos:
+  from-scratch frame-by-frame drawings with drawn mouths, 10–11 frame
+  holds, 30 fps; traced-master demoted to fallback; 24-drawings/s smoother
+  option removed (Clip B, MAD 37.86). `video-craft/zsky_motion/SKILL.md` +
+  `skill.yaml` (demoted to explicit-request-only, user decision 2026-12-01;
+  review metadata renewed, review_after 2026-12-31).
+  `publish/social_publishing_scheduled_browser_retry/SKILL.md` +
+  `skill.yaml` (TikTok slider CAPTCHA 3-attempt rule + TikTok Studio link;
+  review metadata renewed, review_after 2027-01-02).
+  `publish/social_publishing_instagram_cover/skill.yaml` (review metadata
+  renewed 2026-12-03, review_after 2027-01-02). Re-scrubbed on copy: the
+  Kaggle account name + notebook URL in the live sumi `SKILL.md` stay
+  removed; no passwords, keys, tokens, emails, phone numbers or private
+  account IDs in any synced file. "Usama" → "the user" adaptation applied
+  to the synced sumi prose, as in prior runs. Routers updated: video-craft
+  shared-rules build default + Track 1 v10 bullet + Track 6 ZSky wording;
+  publish Track 7 slider rule + Track 2/7 provenance snapshots. Root
+  README mapping updated: sumi 230 → 231 files, total 731 → 732.
+- **Merge adaptations replaced where the live files supersede them:** the
+  merge-time HISTORICAL banners on the playbook and the loop are replaced by
+  the live files' own status notes (v10 banner / DEMOTED title), which say
+  the same thing more currently. Known discrepancy recorded in
+  `video-craft/MERGE-NOTES.md`: the live loop file's status note still names
+  traced-master as the default, while the live `SKILL.md` says v10 — the
+  merged copy mirrors live as-is; the fix belongs in the live skill.
+- **Held back, not published: the 14 official Remotion skills
+  (`remotion-*`).** Installed live 2026-11-30 21:43 from
+  `remotion-dev/skills` (router `remotion-best-practices` + 13 standalone
+  skills, ~270 files, ~1.6 MB). The upstream repo carries no licence file,
+  so republication terms are unconfirmed, and placing 14 skills needs a
+  call on the 5-skill cap. NOT in the merged tree, NOT in the weekly diff
+  map. Recorded in `video-craft/MERGE-NOTES.md` and the root README so a
+  future run picks them up once the licence/placement call lands.
+- **Held back, still: `beyond-gtaclips`** (awaiting Beyond Tahir's written
+  permission; its live `SKILL.md` changed 2026-11-30 15:03 — not synced)
+  **and `anthropic-craft` + the sumi "Anthropic craft" section** (no licence
+  confirmation; the section was removed on copy again this run).
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
+  219 MB, generated media), `__pycache__/`, `.write-lock`. No other live
+  changes existed: every other diff between the live skills and this tree is
+  a merge-time edit (2026-11-14) or a 2026-11-16 sync adaptation — left
+  untouched.

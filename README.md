@@ -39,7 +39,7 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 
 | Original skill | Files | Merged into |
 | --- | --- | --- |
-| sumi | 230 | video-craft |
+| sumi | 231 | video-craft |
 | herk-edit-kit | 126 | video-craft |
 | rea-video | 10 | video-craft |
 | ai-creators-lessons | 1 | video-craft |
@@ -61,7 +61,7 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 | viral-prediction | 2 | publish |
 | social_publishing_scheduled_browser_retry | 2 | publish |
 | zsky_motion | 2 | video-craft |
-| **Total original skill files** | **731** | |
+| **Total original skill files** | **732** | |
 
 ## What is not in this repo (excluded on purpose)
 
@@ -75,6 +75,13 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
   pattern file, and the oh-story pre-read files live outside the skill
   directories. Each skill's `SKILL.md` / `MERGE-NOTES.md` says so where it
   applies.
+- **Held back, not published:** `beyond-gtaclips` (a Beyond Tahir skill —
+  awaiting his written permission), `anthropic-craft` (learnings from
+  Anthropic's repos — its own text requires a separate licence confirmation
+  per item before anything goes public), and the 14 official Remotion skills
+  (`remotion-*`, installed 2026-11-30 from `remotion-dev/skills` — their
+  upstream repo carries no licence file, and placing 14 skills needs a call
+  on the 5-skill cap). See `MERGE-NOTE.md` for the full record.
 
 ## Attribution and licensing — summary
 
