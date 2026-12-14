@@ -6,9 +6,9 @@ social content — free for anyone to use.
 This repo holds **5 merged skills**, built 2026-11-14 by merging 19 original
 skills into 5 groups (see `MERGE-NOTE.md` for why and how). A 20th original
 skill, `viral-prediction`, was added in the weekly sync of 2026-11-16, a
-21st, `zsky_motion`, in the weekly sync of 2026-11-23, and a 22nd,
+21st, `zsky_motion`, in the weekly sync of 2026-11-23, a 22nd,
 `social_publishing_scheduled_browser_retry`, in the weekly sync of
-2026-11-30. Every
+2026-11-30, and a 23rd, `paradox-story`, in the weekly sync of 2026-12-14. Every
 original skill is preserved whole inside its merged skill — nothing was
 deleted. Each merged skill has one `SKILL.md` router at its root, a
 `MERGE-NOTES.md` recording every dedup and conflict decision, and a
@@ -29,13 +29,13 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 
 | Merged skill | One line | Originals inside |
 | --- | --- | --- |
-| `video-craft/` | Make story films and reels end to end — Sumi films, Herk edits, rea-video, creator lessons, SVG art, ZSky motion clips | sumi, herk-edit-kit, rea-video, ai-creators-lessons, sumi-svg, zsky_motion |
+| `video-craft/` | Make story films and reels end to end — Sumi films, Herk edits, rea-video, creator lessons, SVG art, ZSky motion clips, paradox-hook story reels | sumi, herk-edit-kit, rea-video, ai-creators-lessons, sumi-svg, zsky_motion, paradox-story |
 | `youtube-agent/` | YouTube writing, research and packaging only — scripts, hooks, titles, SEO, Shorts | youtube-agent, youtube-automation |
 | `beyond-growth/` | Get found + get clicked — website SEO/AEO/GEO + thumbnail/poster design | beyond-seo, beyond-artist |
 | `ai-services/` | AI services with keys/pricing/setup — voice narration routes, local LLM inference, decision models | leanvox, sumi-voicebox, sumi-elevenlabs, colibri, jev |
 | `publish/` | Getting finished work out — social publishing, Viral Daily runbook, book publishing (KDP), story writing, free virality prediction, scheduled browser retry | facebook-instagram, social_publishing_instagram_cover, viral-daily, beyond-words, oh-story, viral-prediction, social_publishing_scheduled_browser_retry |
 
-## Mapping: 22 originals → 5 merged skills
+## Mapping: 23 originals → 5 merged skills
 
 | Original skill | Files | Merged into |
 | --- | --- | --- |
@@ -61,7 +61,8 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 | viral-prediction | 2 | publish |
 | social_publishing_scheduled_browser_retry | 2 | publish |
 | zsky_motion | 2 | video-craft |
-| **Total original skill files** | **732** | |
+| paradox-story | 1 | video-craft |
+| **Total original skill files** | **733** | |
 
 ## What is not in this repo (excluded on purpose)
 
@@ -70,6 +71,8 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
   repo. The bank's `library.json` / `score.json` metadata files ARE included.
 - **Build artefacts:** `__pycache__/` directories and editor lock files
   (`.write-lock`) are never synced.
+- **Local files referenced by skills but not shipped:** the paradox-story
+  full watch report lives outside the skill directory.
 - **Local tools referenced by skills but not shipped:** the viral-prediction
   local scorer code (`~/workspace/viral-prediction/scorer/`), the Geolyth
   pattern file, and the oh-story pre-read files live outside the skill

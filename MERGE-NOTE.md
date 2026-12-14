@@ -261,3 +261,33 @@ to GitHub.
   changes existed: every other diff between the live skills and this tree is
   a merge-time edit (2026-11-14) or a 2026-11-16 sync adaptation — left
   untouched.
+
+## Weekly sync — 2026-12-14 (sixth run under the merged layout)
+
+- **New skill added: `paradox-story` (1 file) → `video-craft/` (Track 7).**
+  Created live 2026-12-12 from 8 Facebook AI story-explainer videos: paradox
+  hook in the first 3 seconds, context second, objection voiced inside the
+  story, payoff shown before explanation, numbers carrying the stakes, small
+  payoffs every 10–15 seconds, narration-led with one dialogue line, mascot
+  characters (often the object is the character), one shot per sentence,
+  bold word captions with a yellow keyword, ending looped into the opening.
+  Includes the two user corrections: richer scenes (detailed backgrounds,
+  real movement, closer camera — never flat/simple, 2026-12-12) and calm
+  storytelling narration pace with pauses, never rushed (2026-12-13).
+  Router (`video-craft/SKILL.md`), `video-craft/MERGE-NOTES.md` and root
+  README mapping updated: 22 → 23 originals, 732 → 733 files. The full watch
+  report lives outside the skill directory and is NOT shipped (noted in the
+  root README). Re-scrubbed on copy: "Usama" → "the user", the local watch-
+  report path and the first video's TikTok ID removed; no passwords, keys,
+  tokens, emails, phone numbers or private account IDs in the synced file.
+- **No other live changes since 2026-12-07:** every other diff between the
+  live skills and this tree is a merge-time edit (2026-11-14) or a prior sync
+  adaptation ("Usama" → "the user", scrubbed Kaggle/Facebook IDs, dedup
+  pointers) — left untouched.
+- **Held back, still:** `beyond-gtaclips` (awaiting Beyond Tahir's written
+  permission), `anthropic-craft` + the sumi "Anthropic craft" section (no
+  licence confirmation), and the 14 official Remotion skills (`remotion-*`,
+  no upstream licence file; 5-skill-cap placement undecided). NOT in the
+  merged tree, NOT in the weekly diff map.
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
+  219 MB, generated media), `__pycache__/`, `.write-lock`.
