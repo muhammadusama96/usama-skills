@@ -1,6 +1,6 @@
 ---
 name: video-craft
-description: Make story films and reels end to end — Sumi watercolour-anime films (FilmCraft-from-scratch Part 7, current default), fast reel edits in the Herk house style, reverse-engineering any video with rea-video, creator lessons from Nate Herk / Sirio Berati / Jeff Su, SVG art, and ZSky true-motion clips. Use when building, editing, studying or fixing a video of any kind.
+description: Make story films and reels end to end — Sumi watercolour-anime films (FilmCraft-from-scratch Part 7, current default), fast reel edits in the Herk house style, reverse-engineering any video with rea-video, creator lessons from Nate Herk / Sirio Berati / Jeff Su, SVG art, ZSky true-motion clips, and paradox-hook story reels. Use when building, editing, studying or fixing a video of any kind.
 ---
 
 # video-craft
@@ -8,7 +8,8 @@ description: Make story films and reels end to end — Sumi watercolour-anime fi
 One skill for making videos, merged 2026-11-14 from five originals: `sumi`,
 `herk-edit-kit`, `rea-video`, `ai-creators-lessons`, `sumi-svg`. A sixth
 original, `zsky_motion`, was added in the weekly sync of 2026-11-23 as
-Track 6. Every original is preserved whole under its own subfolder below; this file is the router and
+Track 6, and a seventh, `paradox-story`, in the weekly sync of 2026-12-14
+as Track 7. Every original is preserved whole under its own subfolder below; this file is the router and
 the shared rules. When this file and a sub-skill disagree, the scoped rule in
 "Shared rules" below wins — it records the decision made at merge time.
 
@@ -28,6 +29,7 @@ the shared rules. When this file and a sub-skill disagree, the scoped rule in
 | How the best creators actually work | 4 — Creator lessons | § "Track 4" below + `ai-creators-lessons/SKILL.md` |
 | SVG / vector art for a film | 5 — SVG art (sumi-svg) | `sumi-svg/SKILL.md` |
 | True-motion clip from a still image | 6 — ZSky motion (zsky_motion) | `zsky_motion/SKILL.md` |
+| A paradox-hook story-explainer reel (one hero, one paradox, ~60 s) | 7 — Paradox story (paradox-story) | `paradox-story/SKILL.md` |
 | Title/poster frame or subscribe banner | Track 1 (films) or Track 2 (reels) | Poster + banner are bookends for films; reels open on the hook, no card |
 
 ## Shared rules (apply to every track)
@@ -270,6 +272,22 @@ only for shots where true motion is not needed, and say so plainly.
   Never retry the blocked built-in video generator for a motion shot and
   never start Kaggle work for one.
 
+## Track 7 — Paradox story reels (paradox-story)
+
+Source: `paradox-story/` (1 file), added in the weekly sync of 2026-12-14.
+The Facebook AI story-explainer formula learned 2026-12-12 from 8 source
+videos: paradox first (hook in the first 3 s), context second, the viewer's
+objection voiced inside the story, payoff shown before explanation, numbers
+carrying the stakes, small payoffs every 10–15 s, one dialogue line only,
+mascot characters (often the object is the character), one shot per
+sentence, bold word captions with a yellow keyword, and an ending that loops
+into the opening. Two user corrections are part of the standard: scenes must
+be rich (detailed backgrounds, real movement in every shot, closer camera —
+never flat/simple), and narration must be calm storytelling pace with pauses
+between sentences, never rushed/"running". Full detail in
+`paradox-story/SKILL.md`; the standing LIKE/COMMENT/FOLLOW/SUBSCRIBE overlay
+rule still applies.
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
@@ -280,4 +298,5 @@ only for shots where true motion is not needed, and say so plainly.
 | ai-creators-lessons | 1 | `ai-creators-lessons/` | Track 4 — creator lessons (Nate / Sirio / Jeff) |
 | sumi-svg | 8 | `sumi-svg/` | Track 5 — SVG art, three style guides |
 | zsky_motion | 2 | `zsky_motion/` | Track 6 — ZSky true-motion clips |
-| **Total** | **378** | | |
+| paradox-story | 1 | `paradox-story/` | Track 7 — paradox-hook story reels |
+| **Total** | **379** | | |

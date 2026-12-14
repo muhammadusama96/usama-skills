@@ -181,3 +181,19 @@ under their original names.
   219 MB, generated media), `__pycache__/`, `.write-lock`. No other live
   changes existed: every other diff is a merge-time edit (2026-11-14) or a
   2026-11-16 sync adaptation — left untouched.
+
+## Weekly sync 2026-12-14
+
+- **New original added: `paradox-story` (1 file) as Track 7.** Created live
+  2026-12-12, updated 2026-12-13 with the storytelling-pace narration
+  standard; the richer-scene standard (2026-12-12) is in the same file.
+  Copied whole with the usual adaptations: "Usama" → "the user", the local
+  watch-report path (`~/workspace/research_notes/…`, not shipped) and the
+  first video's TikTok ID removed on copy. No secrets in the file. Router
+  updated: description, intro, job table (Track 7 row), new Track 7 section,
+  "What came from where" (total 378 → 379).
+- **Held back, still:** `beyond-gtaclips`, `anthropic-craft` + the sumi
+  "Anthropic craft" section, and the 14 `remotion-*` skills — reasons as
+  recorded in the 2026-12-07 sync above; none changed this week.
+- **Excluded (unchanged):** sumi bundled-bank `.wav` files, `__pycache__/`,
+  `.write-lock`. No other live video-craft changes existed this week.
