@@ -16,3 +16,7 @@
   Valley stays UNNAMED, as in Part 1.
 - First use: Green Valley Part 2, fed with the full Part 1 narration
   (~/workspace/films/green-valley/narration.txt, 605 words).
+- Refreshed 2026-12-15 from upstream v0.13.3 (story-short-write v2.0.0):
+  SKILL.md + story-router.md updated (local copies were identical to old
+  upstream, no local edits lost); this scope note and its Anime Valley
+  constraints still override upstream defaults.
