@@ -1,0 +1,21 @@
+name: workspace_storage_cleanup
+title: Workspace Storage Cleanup
+description: Audit stored files by category and delete only the exact contents the user approved, specifying catch-all categories before any bulk deletion.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 519e88ae-8630-84ac-8889-babc8f88a256
+  - ad55966d-cf66-8c56-b6f4-a4da68daeaa8
+  - assistant-msg-b5cb1869-aa86-40b8-8f56-ce79d193734a
+  - assistant-msg-957bf845-1098-4730-bc45-d71047f8d317
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In 30 days of post-install evidence, no bulk deletion runs on a catch-all or numbered category before its exact contents are specified to the user, and any wait or stop message is verified against the deleting work before the user is told what was held or already deleted.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-19 the user picked numbered storage categories 1, 4 and 5 for deletion, then sent a wait asking to specify category 4 about 90 seconds later. Category 4 was a catch-all labelled other films and downloads, and its video files were already deleted before the stop arrived. The reply to the wait also said category 4 was held and not being deleted before that was verified. No shipped skill covers bulk file deletion or storage cleanup.
+  review_after: 2027-01-19T00:13:00.000000+00:00
+  reviewed_at: 2026-12-20T00:13:00.000000+00:00
