@@ -291,3 +291,36 @@ to GitHub.
   merged tree, NOT in the weekly diff map.
 - **Excluded (unchanged):** sumi bundled-bank `.wav` files (61 files,
   219 MB, generated media), `__pycache__/`, `.write-lock`.
+
+## Weekly sync — 2026-12-21 (seventh run under the merged layout)
+
+- **Five new skills added (23 → 28 originals):** `character-creation`
+  (1 file) → `video-craft/` Track 8; `social_publishing_queue_readiness`
+  (2 files) → `publish/` Track 8; `social_publishing_ai_disclosure`
+  (2 files) → `publish/` Track 9; `workspace_storage_cleanup` (2 files) →
+  `ai-services/` Track 6; `arabic_urdu_text_rendering` (2 files) →
+  `beyond-growth/` Track 3. Routers and root README mapping updated.
+- **Synced (live changes since 2026-12-14, incl. the 2026-12-15 installed-
+  skills refresh with local lessons preserved):** sumi Beyondsumi 2.0
+  (SKILL.md, film-guide + production-flow, tools/*.mjs, install/setup/
+  narration/sound references, scripts; Green Valley playbook split into
+  playbook + failed-routes + original-film-record), sumi-svg Sumi Vector
+  (engine + vendor p5 with licences, lantern example, scene guide),
+  paradox-story (final structure: 4 s thumbnail opening, ~20 s distinct
+  originals, teaser last, Ep.1 chibi format, AI disclosure, growth rules),
+  beyond-seo (10 files), beyond-artist (library split into detail files,
+  44 → 92 files), beyond-words (3 files), oh-story v0.13.3 (3 files),
+  colibri, sumi-voicebox + sumi-elevenlabs setup/script. Total original
+  skill files 733 → 822.
+- **Re-scrubbed on copy:** "Usama" → "the user"; Kaggle account name +
+  notebook URL removed again; the sumi "Anthropic craft" section removed
+  again (held back, no licence confirmation); paradox local paths + TikTok
+  video ID removed; no passwords, keys, tokens, emails, phone numbers or
+  private account IDs in any synced file (secret scan clean).
+- **Held back, still:** `beyond-gtaclips` (awaiting Beyond Tahir's written
+  permission), `anthropic-craft` + the sumi section (no licence
+  confirmation), and the 14 official Remotion skills (`remotion-*`, no
+  upstream licence file; 5-skill-cap placement undecided). NOT in the
+  merged tree, NOT in the weekly diff map.
+- **Excluded (unchanged):** sumi bundled-bank generated audio (`.wav` and
+  now `.flac`), `__pycache__/`, `.write-lock`. No file over ~50 MB.

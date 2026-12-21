@@ -8,7 +8,11 @@ skills into 5 groups (see `MERGE-NOTE.md` for why and how). A 20th original
 skill, `viral-prediction`, was added in the weekly sync of 2026-11-16, a
 21st, `zsky_motion`, in the weekly sync of 2026-11-23, a 22nd,
 `social_publishing_scheduled_browser_retry`, in the weekly sync of
-2026-11-30, and a 23rd, `paradox-story`, in the weekly sync of 2026-12-14. Every
+2026-11-30, a 23rd, `paradox-story`, in the weekly sync of 2026-12-14, and
+five more (`character-creation`, `social_publishing_queue_readiness`,
+`social_publishing_ai_disclosure`, `workspace_storage_cleanup`,
+`arabic_urdu_text_rendering`) in the weekly sync of 2026-12-21 — 28
+originals in all. Every
 original skill is preserved whole inside its merged skill — nothing was
 deleted. Each merged skill has one `SKILL.md` router at its root, a
 `MERGE-NOTES.md` recording every dedup and conflict decision, and a
@@ -29,25 +33,25 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 
 | Merged skill | One line | Originals inside |
 | --- | --- | --- |
-| `video-craft/` | Make story films and reels end to end — Sumi films, Herk edits, rea-video, creator lessons, SVG art, ZSky motion clips, paradox-hook story reels | sumi, herk-edit-kit, rea-video, ai-creators-lessons, sumi-svg, zsky_motion, paradox-story |
+| `video-craft/` | Make story films and reels end to end — Sumi films, Herk edits, rea-video, creator lessons, SVG art, ZSky motion clips, paradox-hook story reels, character creation | sumi, herk-edit-kit, rea-video, ai-creators-lessons, sumi-svg, zsky_motion, paradox-story, character-creation |
 | `youtube-agent/` | YouTube writing, research and packaging only — scripts, hooks, titles, SEO, Shorts | youtube-agent, youtube-automation |
-| `beyond-growth/` | Get found + get clicked — website SEO/AEO/GEO + thumbnail/poster design | beyond-seo, beyond-artist |
-| `ai-services/` | AI services with keys/pricing/setup — voice narration routes, local LLM inference, decision models | leanvox, sumi-voicebox, sumi-elevenlabs, colibri, jev |
-| `publish/` | Getting finished work out — social publishing, Viral Daily runbook, book publishing (KDP), story writing, free virality prediction, scheduled browser retry | facebook-instagram, social_publishing_instagram_cover, viral-daily, beyond-words, oh-story, viral-prediction, social_publishing_scheduled_browser_retry |
+| `beyond-growth/` | Get found + get clicked — website SEO/AEO/GEO + thumbnail/poster design + Arabic/Urdu text rendering | beyond-seo, beyond-artist, arabic_urdu_text_rendering |
+| `ai-services/` | AI services with keys/pricing/setup — voice narration routes, local LLM inference, decision models, workspace storage cleanup | leanvox, sumi-voicebox, sumi-elevenlabs, colibri, jev, workspace_storage_cleanup |
+| `publish/` | Getting finished work out — social publishing, Viral Daily runbook, book publishing (KDP), story writing, free virality prediction, scheduled browser retry, queue readiness, AI disclosure | facebook-instagram, social_publishing_instagram_cover, viral-daily, beyond-words, oh-story, viral-prediction, social_publishing_scheduled_browser_retry, social_publishing_queue_readiness, social_publishing_ai_disclosure |
 
-## Mapping: 23 originals → 5 merged skills
+## Mapping: 28 originals → 5 merged skills
 
 | Original skill | Files | Merged into |
 | --- | --- | --- |
-| sumi | 231 | video-craft |
+| sumi | 252 | video-craft |
 | herk-edit-kit | 126 | video-craft |
 | rea-video | 10 | video-craft |
 | ai-creators-lessons | 1 | video-craft |
-| sumi-svg | 8 | video-craft |
+| sumi-svg | 19 | video-craft |
 | youtube-agent | 24 | youtube-agent |
 | youtube-automation | 2 | youtube-agent |
 | beyond-seo | 135 | beyond-growth |
-| beyond-artist | 44 | beyond-growth |
+| beyond-artist | 92 | beyond-growth |
 | leanvox | 9 | ai-services |
 | sumi-voicebox | 4 | ai-services |
 | sumi-elevenlabs | 4 | ai-services |
@@ -62,13 +66,18 @@ Find him at: YouTube https://www.youtube.com/@beyondtahir · Instagram https://w
 | social_publishing_scheduled_browser_retry | 2 | publish |
 | zsky_motion | 2 | video-craft |
 | paradox-story | 1 | video-craft |
-| **Total original skill files** | **733** | |
+| character-creation | 1 | video-craft |
+| social_publishing_queue_readiness | 2 | publish |
+| social_publishing_ai_disclosure | 2 | publish |
+| workspace_storage_cleanup | 2 | ai-services |
+| arabic_urdu_text_rendering | 2 | beyond-growth |
+| **Total original skill files** | **822** | |
 
 ## What is not in this repo (excluded on purpose)
 
-- **Generated media:** sumi's sound-library bundled-bank `.wav` files (61
-  files, 219 MB) are generated audio, not skill content — excluded from the
-  repo. The bank's `library.json` / `score.json` metadata files ARE included.
+- **Generated media:** sumi's sound-library bundled-bank audio files
+  (`.wav` and `.flac`) are generated audio, not skill content — excluded
+  from the repo. The bank's `library.json` / `score.json` metadata files ARE included.
 - **Build artefacts:** `__pycache__/` directories and editor lock files
   (`.write-lock`) are never synced.
 - **Local files referenced by skills but not shipped:** the paradox-story
