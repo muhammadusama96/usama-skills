@@ -29,3 +29,7 @@ preserved whole under their original names. Both originals are by Beyond Tahir.
   repo-root MIT (Copyright (c) 2026 Muhammad Usama) covers ONLY Usama's own
   contributions. Confirm with Beyond Tahir before relying on them staying
   public or redistributing them. See `CREDITS.md`.
+
+## Weekly sync 2026-12-21
+
+2026-12-21 sync: beyond-seo updates and beyond-artist library split (44 → 92 files) synced; arabic_urdu_text_rendering added as Track 3.

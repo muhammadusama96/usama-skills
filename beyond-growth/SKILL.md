@@ -7,6 +7,8 @@ description: Get found and get clicked — website SEO, AEO and GEO plus thumbna
 
 Merged 2026-11-14 from two originals, both by Beyond Tahir: `beyond-seo`
 (website SEO / AEO / GEO) and `beyond-artist` (thumbnail and poster design).
+A third original, `arabic_urdu_text_rendering`, was added in the weekly sync
+of 2026-12-21 as Track 3 (poster/caption text in Arabic and Urdu script).
 Every original file is preserved whole under its own subfolder; this file is
 the router and the shared rules.
 
@@ -32,6 +34,7 @@ Credit: **Beyond Tahir** — @beyondtahir — https://www.youtube.com/@beyondtah
 | AEO / GEO: be the answer AI engines cite | 1 — Get found (beyond-seo) | `beyond-seo/playbooks/aeo-geo/` |
 | Content, competitor or backlink work | 1 — Get found (beyond-seo) | `beyond-seo/playbooks/` |
 | Thumbnail, poster or social visual | 2 — Get clicked (beyond-artist) | `beyond-artist/SKILL.md` |
+| Arabic / Urdu text on a poster, image or caption | 3 — Arabic/Urdu rendering | `arabic_urdu_text_rendering/SKILL.md` |
 
 ## Shared rules
 
@@ -78,7 +81,7 @@ Ashraf — Beyond Tahir.
 
 ## Track 2 — Get clicked (beyond-artist)
 
-Source: `beyond-artist/` (44 files), author Beyond Tahir.
+Source: `beyond-artist/` (92 files), author Beyond Tahir.
 
 - **Thumbnails, carousels, posters, social posts.** Design that earns the click
   without lying about the content. Thumbnail text stays short — max 5 words for
@@ -92,10 +95,18 @@ Source: `beyond-artist/` (44 files), author Beyond Tahir.
   test reports say 1.8.0. That is why no version is stamped on this merged skill
   (see the note at the top). Do not quote either number as settled.
 
+## Track 3 — Arabic and Urdu text rendering (arabic_urdu_text_rendering)
+
+Source: `arabic_urdu_text_rendering/` (2 files), added in the weekly sync
+of 2026-12-21. Render Arabic/Urdu with real right-to-left shaping (never
+hand-reversed strings or image-model lettering), verify diacritics and
+letter joining at zoom crop by crop before delivery.
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
 | --- | --- | --- | --- |
 | beyond-seo | 135 | `beyond-seo/` | Track 1 — SEO / AEO / GEO (docs-only as staged) |
-| beyond-artist | 44 | `beyond-artist/` | Track 2 — thumbnails, posters, social design |
-| **Total** | **179** | | |
+| beyond-artist | 92 | `beyond-artist/` | Track 2 — thumbnails, posters, social design |
+| arabic_urdu_text_rendering | 2 | `arabic_urdu_text_rendering/` | Track 3 — Arabic/Urdu text rendering |
+| **Total** | **229** | | |
