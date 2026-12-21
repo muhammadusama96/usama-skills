@@ -1,0 +1,22 @@
+name: arabic_urdu_text_rendering
+title: Arabic and Urdu Text Rendering
+description: Render Arabic or Urdu text into a poster, image, caption or document with correct joining and diacritics, verified at zoom before delivery.
+category: Writing
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 838bf826-1ac0-85f8-9ae0-20c2794e2206
+  - 1af1d73e-6c57-8188-a9eb-494db7ba8927
+  - assistant-msg-9a4ef931-3098-5434-d2d8-e08611a6b3cd
+  - f3b8b60f-ac87-8817-b0be-d6bc822e3b8c
+  - e442365c-912e-867e-8693-1469df1ea9a0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In 30 days of post-install evidence, no Arabic or Urdu poster, image or caption reaches the user with wrong joining, a misplaced diacritic or a space inside an Arabic hashtag, and no rendered text is claimed verified letter by letter unless zoomed crops of each line were actually read against the source text.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-20 a dua poster with Urdu meaning was sent with broken Urdu joining and crowded Arabic diacritics, then resent claiming letter by letter verification while the kasra still sat above the letter and read as ya rabba instead of ya rabbi, so the user corrected it twice. The same day a live caption carried a space inside an Arabic hashtag. The shipped translation skill says to check the exported file but has no right to left shaping, diacritic placement or zoom verification method.
+  review_after: 2027-01-21T00:16:00.000000+00:00
+  reviewed_at: 2026-12-21T00:16:00.000000+00:00
