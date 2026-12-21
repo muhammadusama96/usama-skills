@@ -31,3 +31,7 @@ Merged from: leanvox (9) + sumi-voicebox (4) + sumi-elevenlabs (4) + colibri (1)
   files (verified at merge time by pattern scan — no matches).
 - Voicebox: "The app's MIT license does not replace each selected model/preset's
   license." Chatterbox Turbo is the approved local narration route for films.
+
+## Weekly sync 2026-12-21
+
+2026-12-21 sync: colibri, sumi-voicebox and sumi-elevenlabs updates synced; workspace_storage_cleanup added as Track 6.

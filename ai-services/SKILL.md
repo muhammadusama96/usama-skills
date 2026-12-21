@@ -6,7 +6,9 @@ description: AI services with keys, pricing and setup — voice narration routes
 # ai-services
 
 Merged 2026-11-14 from five originals: `leanvox`, `sumi-voicebox`,
-`sumi-elevenlabs`, `colibri`, `jev`. Every original file is preserved whole
+`sumi-elevenlabs`, `colibri`, `jev`. A sixth original,
+`workspace_storage_cleanup`, was added in the weekly sync of 2026-12-21 as
+Track 6 (local workspace storage audits and safe deletion). Every original file is preserved whole
 under its own subfolder; this file is the router and the shared rules.
 
 > **Credit — Beyond Tahir.** The Voicebox and ElevenLabs companion skills in
@@ -24,6 +26,7 @@ under its own subfolder; this file is the router and the shared rules.
 | Cloud narration + voice cloning (paid) | 3 — ElevenLabs | `sumi-elevenlabs/SKILL.md` |
 | Run an LLM locally (inference engine) | 4 — Colibri | `colibri/SKILL.md` |
 | Replace a prompt-and-parse step with a typed question | 5 — TypeSafe / Jev | `jev/SKILL.md` |
+| Audit / clean up workspace storage safely | 6 — Storage cleanup | `workspace_storage_cleanup/SKILL.md` |
 
 ## Shared rules — security posture (applies to every track)
 
@@ -139,6 +142,13 @@ https://docs.typesafe.ai/llms.txt, https://api.typesafe.ai/openapi.json.
   programmable common sense fits in an app.
 - **Key:** `TYPESAFE_API_KEY` — by name only, per the shared rules above.
 
+## Track 6 — Workspace storage cleanup (workspace_storage_cleanup)
+
+Source: `workspace_storage_cleanup/` (2 files), added in the weekly sync of
+2026-12-21. Audit by category before offering deletion, specify catch-all
+contents before deleting them, delete one approved category at a time, and
+halt instantly on a wait/stop.
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
@@ -148,4 +158,5 @@ https://docs.typesafe.ai/llms.txt, https://api.typesafe.ai/openapi.json.
 | sumi-elevenlabs | 4 | `sumi-elevenlabs/` | Track 3 — cloud narration + cloning (reference posture) |
 | colibri | 1 | `colibri/` | Track 4 — local LLM inference (NOT voice) |
 | jev | 2 | `jev/` | Track 5 — decision models (TypeSafe / Jev) |
-| **Total** | **20** | | |
+| workspace_storage_cleanup | 2 | `workspace_storage_cleanup/` | Track 6 — workspace storage cleanup |
+| **Total** | **22** | | |
