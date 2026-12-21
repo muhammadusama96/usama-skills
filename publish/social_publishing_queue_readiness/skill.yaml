@@ -1,0 +1,23 @@
+name: social_publishing_queue_readiness
+title: Scheduled Queue Readiness
+description: Reconcile built posts against their upload queue before a scheduled slot so a finished file is never left unqueued and a slot never arrives empty.
+category: Business
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 80df6bb4-cf02-83f8-b81d-e8e299cb93e9
+  - 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+  - /opt/muse/skills/social-publishing/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In 30 days of post-install evidence, no scheduled upload slot arrives empty because a built and gate-passed file was never marked ready in its queue, and every build-ahead run ends with the queue re-read and its ready count checked against the coming slots.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-16 a morning scheduled slot found an empty queue because two built videos had never been marked ready, and the user's ordered that this neglect not happen again. The shipped social_publishing base covers approving and verifying posts but has no build-ahead queue reconciliation step, and the fix was wired only into one series job body, so this amendment carries the check to every scheduled queue.
+  review_after: 2027-01-16T00:55:00.000000+00:00
+  reviewed_at: 2026-12-17T00:55:00.000000+00:00
