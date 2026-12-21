@@ -9,7 +9,8 @@ One skill for making videos, merged 2026-11-14 from five originals: `sumi`,
 `herk-edit-kit`, `rea-video`, `ai-creators-lessons`, `sumi-svg`. A sixth
 original, `zsky_motion`, was added in the weekly sync of 2026-11-23 as
 Track 6, and a seventh, `paradox-story`, in the weekly sync of 2026-12-14
-as Track 7. Every original is preserved whole under its own subfolder below; this file is the router and
+as Track 7, and an eighth, `character-creation`, in the weekly sync of
+2026-12-21 as Track 8. Every original is preserved whole under its own subfolder below; this file is the router and
 the shared rules. When this file and a sub-skill disagree, the scoped rule in
 "Shared rules" below wins — it records the decision made at merge time.
 
@@ -30,6 +31,7 @@ the shared rules. When this file and a sub-skill disagree, the scoped rule in
 | SVG / vector art for a film | 5 — SVG art (sumi-svg) | `sumi-svg/SKILL.md` |
 | True-motion clip from a still image | 6 — ZSky motion (zsky_motion) | `zsky_motion/SKILL.md` |
 | A paradox-hook story-explainer reel (one hero, one paradox, ~60 s) | 7 — Paradox story (paradox-story) | `paradox-story/SKILL.md` |
+| Recurring-character consistency (sheets, locks, QA) | 8 — Character creation | `character-creation/SKILL.md` |
 | Title/poster frame or subscribe banner | Track 1 (films) or Track 2 (reels) | Poster + banner are bookends for films; reels open on the hook, no card |
 
 ## Shared rules (apply to every track)
@@ -288,15 +290,24 @@ between sentences, never rushed/"running". Full detail in
 `paradox-story/SKILL.md`; the standing LIKE/COMMENT/FOLLOW/SUBSCRIBE overlay
 rule still applies.
 
+## Track 8 — Character creation (character-creation)
+
+Source: `character-creation/` (1 file), added in the weekly sync of
+2026-12-21. Sheet first, scenes second: character bible + continuity sheet
+(turnaround, expressions, pose set, palette) locked before any scene, sheet
+attached as reference every scene, identity block verbatim, QA gate on every
+shot — drift means regenerate. Full detail in `character-creation/SKILL.md`.
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
 | --- | --- | --- | --- |
-| sumi | 231 | `sumi/` | Track 1 — story films, playbook, three styles |
+| sumi | 252 | `sumi/` | Track 1 — story films, playbook, three styles |
 | herk-edit-kit | 126 | `herk-edit-kit/` | Track 2 — reel edits, house numbers |
 | rea-video | 10 | `rea-video/` | Track 3 — reverse-engineering (Chinese originals) |
 | ai-creators-lessons | 1 | `ai-creators-lessons/` | Track 4 — creator lessons (Nate / Sirio / Jeff) |
-| sumi-svg | 8 | `sumi-svg/` | Track 5 — SVG art, three style guides |
+| sumi-svg | 19 | `sumi-svg/` | Track 5 — SVG art, three style guides |
 | zsky_motion | 2 | `zsky_motion/` | Track 6 — ZSky true-motion clips |
 | paradox-story | 1 | `paradox-story/` | Track 7 — paradox-hook story reels |
-| **Total** | **379** | | |
+| character-creation | 1 | `character-creation/` | Track 8 — character sheets and consistency |
+| **Total** | **413** | | |

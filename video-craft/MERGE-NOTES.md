@@ -197,3 +197,7 @@ under their original names.
   recorded in the 2026-12-07 sync above; none changed this week.
 - **Excluded (unchanged):** sumi bundled-bank `.wav` files, `__pycache__/`,
   `.write-lock`. No other live video-craft changes existed this week.
+
+## Weekly sync 2026-12-21
+
+2026-12-21 sync: sumi Beyondsumi 2.0 + sumi-svg Vector + paradox-story final structure synced; character-creation added as Track 8. Anthropic-craft section and Kaggle account/URL re-scrubbed out; beyond-gtaclips, anthropic-craft and remotion-* still held back.
