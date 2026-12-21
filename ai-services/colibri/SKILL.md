@@ -1,5 +1,8 @@
 # Colibri — learned 2026-11-05 from JustVugg/colibri
 
+
+Repo refreshed 2026-12-15 to 3f367b9b (2026-12-06); this learned note was not rewritten — re-verify details against the repo before relying on them.
+
 Source: https://github.com/JustVugg/colibri (cloned to ~/workspace/colibri, 62 MB, README 893 lines, v2.1.0 in the README example). Via Beyond Tahir's Instagram post shared by the user, 2026-11-05.
 
 ## What it is — and what it is NOT
