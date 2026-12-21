@@ -1,11 +1,15 @@
 ---
 name: sumi
-description: "Create and revise Japanese Sumi animated films in Sumi Original, Sumi Light or Sumi Dark. Guide setup, story, direction, original artwork, animation, narration, local sound and review."
+description: "Create and revise Japanese Sumi animated films frame by frame (Beyondsumi 2.0 studio: writer, director, artist, animator, sound, checker; Sumi Dark, Light, Vector, plus local Original/V10). Guide setup, story, direction, original artwork, animation, narration, local sound and review."
 ---
 
 # Beyondsumi · Sumi
 
-Version 1.0.1. A guided local film studio with exactly **Sumi Original, Sumi Light and Sumi Dark**. Use the user's current brief, external preferences and current project record. Preserve prior films and paused work; changing the skill does not resume a film. Keep credentials/recordings outside the portable package.
+Version 1.0.1 local + Beyondsumi 2.0.0 upstream merged 2026-12-15. A guided local film studio with exactly **Sumi Original, Sumi Light and Sumi Dark**. Use the user's current brief, external preferences and current project record. Preserve prior films and paused work; changing the skill does not resume a film. Keep credentials/recordings outside the portable package.
+
+## Beyondsumi 2.0.0 upstream update (merged 2026-12-15, local rules prevail)
+
+Upstream 2.0.0 restructured Sumi as a small hand-drawn studio — writer, director, artist, animator, sound, checker roles (separate sub-skills in `~/workspace/beyondsumi/skills/`, not installed individually here) — with styles Sumi Dark / Light / Vector (Original dropped upstream; kept locally because the user's series register and lessons use it). Its one rule matches the local V10 standard: **every movement is drawn** — never warp/morph/rig a picture or pass a slow zoom on a still as animation. New upstream material merged into this copy: [film guide](references/film-guide.md), [production flow](references/production-flow.md), `tools/*.mjs` (plan/render, motion/drawing/review checks, lip-sync, captions-from-voice, sound mix/effects, sheet tools), bundled sound-bank music, and updated setup/narration/sound references. Upstream deleted many 1.x validators/references; those files are KEPT locally because local lessons and past builds reference them. Where 2.0 conflicts with the user's standing rules, local rules win: V10 default, overlay/credit/gate, voice rules, short replies and full-authority working (upstream's treat-every-user-as-beginner guiding does NOT apply to the user).
 
 ## Load only what the task needs
 
@@ -282,6 +286,7 @@ Working settings (canonical script: ~/workspace/kaggle-gpu/generate_video_test_w
 ## Divide rule — parallelize every build (standing, user decision 2026-11-14)
 
 Divide every video build among MORE agents working in parallel so it takes less time. Independent pieces (script, voice, poster/banner, clips, captions, metadata) each go to their own agent at the same time. Every gate runs its ten reviewers in parallel, then the jury. Only truly dependent steps stay sequential (assembly needs narration + clips; the gate needs the assembled video). Same quality bar and checks, just faster. Parallel reviewers cost the same tokens as sequential ones — only wall-clock time is saved.
+
 
 ## FilmCraft-from-scratch build process — DEFAULT for every scheduled video, ALL schedules (standing, user decision 2026-11-14 ~06:39)
 
