@@ -121,3 +121,7 @@ preserved whole under their original names.
 - **Excluded (unchanged):** `__pycache__/`, `.write-lock`. No other live
   changes existed: every other diff is a merge-time edit (2026-11-14) or a
   2026-11-16 sync adaptation — left untouched.
+
+## Weekly sync 2026-12-21
+
+2026-12-21 sync: beyond-words and oh-story updates synced; social_publishing_queue_readiness (Track 8) and social_publishing_ai_disclosure (Track 9) added.

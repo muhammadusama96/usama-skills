@@ -9,7 +9,10 @@ Merged 2026-11-14 from five originals: `facebook-instagram`,
 `social_publishing_instagram_cover`, `viral-daily`, `beyond-words`, `oh-story`.
 A sixth original, `viral-prediction`, was added in the weekly sync of
 2026-11-16 as Track 6, and a seventh, `social_publishing_scheduled_browser_retry`,
-in the weekly sync of 2026-11-30 as Track 7. Every original file is preserved whole under its own
+in the weekly sync of 2026-11-30 as Track 7, an eighth,
+`social_publishing_queue_readiness`, and a ninth,
+`social_publishing_ai_disclosure`, in the weekly sync of 2026-12-21 as
+Tracks 8 and 9. Every original file is preserved whole under its own
 subfolder; this file is the router and the shared rules.
 
 > **Credit — Beyond Tahir.** The book-publishing track in this skill
@@ -276,6 +279,21 @@ post and the signed-in account.
   amendment stands alone here. The skill is a managed learned skill inside its
   30-day measurement window (to 2027-01-02).
 
+## Track 8 — Scheduled queue readiness (social_publishing_queue_readiness)
+
+Source: `social_publishing_queue_readiness/` (2 files), added in the weekly
+sync of 2026-12-21. Reconcile the queue before building: a built file with
+no ready queue entry is unfinished; re-read the queue, recompute checksums,
+confirm every coming slot has exactly one ready entry, and report a short
+queue at once instead of ending quietly.
+
+## Track 9 — AI label diagnosis and disclosure (social_publishing_ai_disclosure)
+
+Source: `social_publishing_ai_disclosure/` (2 files), added in the weekly
+sync of 2026-12-21. Diagnose before promising a fix for a platform AI
+label, and disclose instead of evading: AI disclosure toggle ON for
+AI-generated uploads, no provenance stripping to pass AI content as non-AI.
+
 ## What came from where
 
 | Original skill | Files | Lives at | Role in this merged skill |
@@ -287,4 +305,6 @@ post and the signed-in account.
 | oh-story | 3 | `oh-story/` | Track 5 — story writing (appendix; pre-reads absent) |
 | viral-prediction | 2 | `viral-prediction/` | Track 6 — free virality prediction (local scorer not shipped) |
 | social_publishing_scheduled_browser_retry | 2 | `social_publishing_scheduled_browser_retry/` | Track 7 — scheduled browser verification retry |
-| **Total** | **129** | | |
+| social_publishing_queue_readiness | 2 | `social_publishing_queue_readiness/` | Track 8 — scheduled queue readiness |
+| social_publishing_ai_disclosure | 2 | `social_publishing_ai_disclosure/` | Track 9 — AI label diagnosis and disclosure |
+| **Total** | **133** | | |
